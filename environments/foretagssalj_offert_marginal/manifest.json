@@ -1,0 +1,28 @@
+{
+  "id": "foretagssalj_offert_marginal",
+  "title": "B2B-offert, volymrabatt och bruttomarginal",
+  "area": "sales",
+  "capability": "calculate",
+  "ssyk_code": "3322",
+  "isced_f": "0416",
+  "archetype": "typed_calculation_decision",
+  "language": "sv",
+  "version": "0.2.0",
+  "contract": "0.2",
+  "interaction": "typed_answer",
+  "description": "Beräkna B2B-nettopris med trappstegs-volymrabatt, bruttomarginal i procent och behov av chefsgodkännande (task_catalogue 3322-03).",
+  "data_license": "Apache-2.0",
+  "data_source": "synthetic procedural generator grounded in naiss-se/swedish-personas-v3",
+  "qualification": {
+    "contract": "pending",
+    "L1": "pending",
+    "L2": "pending",
+    "L3": "pending"
+  },
+  "resources": {
+    "contract": "CPU, standard library",
+    "rollouts": "any OpenAI-compatible chat model (svrl.rollout)"
+  },
+  "splits": "SHA-256-derived train/dev/eval namespaces + UUID-hash persona isolation",
+  "answer_type": "mapping"
+}

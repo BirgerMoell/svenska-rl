@@ -26,6 +26,15 @@ def main():
     export_hf.add_argument("--out", required=True)
     export_hf.add_argument("--count", type=int, default=2000)
     export_hf.add_argument("--eval-count", type=int, default=None)
+    export_hf.add_argument("--include-harbor", action="store_true", help="also export Harbor container tasks")
+    export_hf.add_argument("--harbor-train", type=int, default=24)
+    export_hf.add_argument("--harbor-eval", type=int, default=12)
+    export_harbor = commands.add_parser("export-harbor", help="export Harbor container tasks + grader-audit")
+    export_harbor.add_argument("environment", help="environment id or 'all'")
+    export_harbor.add_argument("--out", required=True)
+    export_harbor.add_argument("--train", type=int, default=84)
+    export_harbor.add_argument("--eval", type=int, default=24)
+    export_harbor.add_argument("--audit", action="store_true", help="run offline oracle + adversarial grader-audit")
     rollout = commands.add_parser("rollout", help="evaluate an OpenAI-compatible chat model (L1 baseline)")
     rollout.add_argument("environment")
     rollout.add_argument("--base-url", required=True)
@@ -73,7 +82,21 @@ def main():
         print(json.dumps(export(args.environment, args.split, args.count, args.out, args.start), indent=2))
     elif args.command == "export-hf":
         from svrl.export import export_hf
-        print(json.dumps(export_hf(args.out, args.count, args.eval_count), indent=2))
+        print(json.dumps(export_hf(args.out, args.count, args.eval_count,
+                                   include_harbor=args.include_harbor,
+                                   harbor_train=args.harbor_train,
+                                   harbor_eval=args.harbor_eval), indent=2))
+    elif args.command == "export-harbor":
+        from pathlib import Path
+        from svrl.harbor import audit_harbor_env, export_harbor_env
+        targets = [m["id"] for m in manifests()] if args.environment == "all" else [args.environment]
+        results = []
+        for eid in targets:
+            res = export_harbor_env(eid, Path(args.out), train_count=args.train, eval_count=args.eval)
+            if args.audit and not res.get("skipped"):
+                res["audit"] = audit_harbor_env(Path(args.out) / "tasks" / eid, max_tasks=args.eval)
+            results.append(res)
+        print(json.dumps(results, ensure_ascii=False, indent=2))
     elif args.command == "rollout":
         from svrl.rollout import ChatClient, rollout
         client = ChatClient(args.base_url, args.model, args.api_key, args.temperature, args.max_tokens)

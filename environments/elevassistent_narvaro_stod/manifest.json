@@ -1,0 +1,20 @@
+{
+  "id": "elevassistent_narvaro_stod",
+  "title": "Uppföljning av elevstöd och rektorsanmälan",
+  "area": "education",
+  "capability": "reconcile",
+  "ssyk_code": "5312",
+  "isced_f": "0922",
+  "archetype": "persona_intake_triage",
+  "language": "sv",
+  "version": "0.2.0",
+  "contract": "0.2",
+  "interaction": "typed_answer",
+  "description": "Summera genomfört elevstöd, inställda minuter p.g.a. personalbrist och avgör anmälningsskyldighet till rektor (5312-07).",
+  "data_license": "Apache-2.0",
+  "data_source": "synthetic procedural generator grounded in naiss-se/swedish-personas-v3",
+  "qualification": {"contract": "pending", "L1": "pending", "L2": "pending", "L3": "pending"},
+  "resources": {"contract": "CPU, standard library", "rollouts": "any OpenAI-compatible chat model (svrl.rollout)"},
+  "splits": "SHA-256-derived train/dev/eval namespaces + UUID-hash persona isolation",
+  "answer_type": "mapping"
+}

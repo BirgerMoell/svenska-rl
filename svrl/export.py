@@ -72,18 +72,32 @@ synthetic tasks from one simulated Swedish organisation, scored by code against 
 - **Tool episodes** (`svrl_tool_episode`): multi-turn tool use; `ground_truth` is the episode handle and the
   episode runs through `svrl.core.load(env).reset(seed, split)` (`svrl.rollout` is a reference runner).
 
-| Environment | Interaction | Description |
-|---|---|---|
+| Environment | Interaction | SSYK | ISCED-F | Description |
+|---|---|---|---|---|
 {table}
 
-Splits use separate SHA-256 RNG namespaces; eval is public and reproducible, not a secret benchmark.
+### Usage
+
+- **Hugging Face Datasets (RLVR / GRPO)**: `load_dataset("<repo-id>", "<env_id>")` or `load_dataset("<repo-id>", "environments")` for the environment registry.
+- **Harbor Containerized Eval** (if exported with `--include-harbor`): `harbor run --path tasks/<env_id> --agent oracle`.
+
+Splits use separate SHA-256 RNG namespaces (and UUID-hash persona partitions for persona-grounded environments); eval is public and reproducible, not a secret benchmark.
 All data is synthetic (no real persons or companies). Source digest: `{digest}`.
 """
 
 
-def export_hf(out: str, count: int, eval_count: int | None = None) -> dict:
+def export_hf(
+    out: str,
+    count: int,
+    eval_count: int | None = None,
+    include_harbor: bool = False,
+    harbor_train: int = 24,
+    harbor_eval: int = 12,
+) -> dict:
+    from svrl.harbor import audit_harbor_env, export_harbor_env
+
     root = Path(out)
-    configs, table, report = [], [], {}
+    configs, table, report, env_rows, audits = [], [], {}, [], {}
     for m in manifests():
         eid = m["id"]
         files = []
@@ -94,7 +108,40 @@ def export_hf(out: str, count: int, eval_count: int | None = None) -> dict:
             files.append(f"    - split: {'validation' if split == 'dev' else 'test' if split == 'eval' else split}\n"
                          f"      path: data/{eid}/{split}.jsonl")
         configs.append(f"- config_name: {eid}\n  data_files:\n" + "\n".join(files))
-        table.append(f"| `{eid}` | {m['interaction']} | {m['title']}: {m.get('description', '')} |")
+
+        harbor_info = None
+        if include_harbor:
+            h_res = export_harbor_env(eid, root, train_count=harbor_train, eval_count=harbor_eval)
+            if not h_res.get("skipped"):
+                harbor_info = audit_harbor_env(root / "tasks" / eid, max_tasks=harbor_eval)
+                audits[eid] = harbor_info
+
+        env_rows.append({
+            "id": eid,
+            "title": m["title"],
+            "area": m.get("area", ""),
+            "capability": m.get("capability", ""),
+            "ssyk_code": m.get("ssyk_code", ""),
+            "isced_f": m.get("isced_f", ""),
+            "archetype": m.get("archetype", ""),
+            "interaction": m["interaction"],
+            "description": m.get("description", ""),
+            "data_source": m.get("data_source", ""),
+            "harbor_exported": harbor_info is not None,
+            "harbor_audit": harbor_info,
+        })
+        table.append(
+            f"| `{eid}` | {m['interaction']} | `{m.get('ssyk_code', '-')}` | "
+            f"`{m.get('isced_f', '-')}` | {m['title']}: {m.get('description', '')} |"
+        )
+
+    reg_path = root / "data" / "environments.jsonl"
+    reg_path.parent.mkdir(parents=True, exist_ok=True)
+    with reg_path.open("w", encoding="utf-8") as f:
+        for r in env_rows:
+            f.write(json.dumps(r, ensure_ascii=False) + "\n")
+    configs.insert(0, "- config_name: environments\n  data_files:\n    - split: train\n      path: data/environments.jsonl")
+
     (root / "README.md").write_text(CARD.format(configs="\n".join(configs), table="\n".join(table),
                                                 digest=source_digest()), encoding="utf-8")
-    return {"path": str(root), "rows": report}
+    return {"path": str(root), "environments": len(env_rows), "rows": report, "harbor_audits": audits}
