@@ -1,0 +1,20 @@
+{
+  "id": "civilingenjor_bygg_snolast",
+  "title": "Snölastberäkning på tak enligt Eurokod",
+  "area": "construction",
+  "capability": "calculate",
+  "ssyk_code": "2142",
+  "isced_f": "0714",
+  "archetype": "typed_calculation_decision",
+  "language": "sv",
+  "version": "0.2.0",
+  "contract": "0.2",
+  "interaction": "typed_answer",
+  "description": "Beräkna karakteristisk taksnölast (kN/m²) och total snölast (kN) enligt SS-EN 1991-1-3 (2142-01).",
+  "data_license": "Apache-2.0",
+  "data_source": "synthetic procedural generator grounded in naiss-se/swedish-personas-v3",
+  "qualification": {"contract": "pending", "L1": "pending", "L2": "pending", "L3": "pending"},
+  "resources": {"contract": "CPU, standard library", "rollouts": "any OpenAI-compatible chat model (svrl.rollout)"},
+  "splits": "SHA-256-derived train/dev/eval namespaces + UUID-hash persona isolation",
+  "answer_type": "mapping"
+}

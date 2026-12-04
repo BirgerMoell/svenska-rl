@@ -1,0 +1,20 @@
+{
+  "id": "forskola_narvaro_allergi_tavla",
+  "title": "Morgoninskrivning och specialkost på förskola",
+  "area": "education",
+  "capability": "execute",
+  "ssyk_code": "2343",
+  "isced_f": "0113",
+  "archetype": "tool_workflow",
+  "language": "sv",
+  "version": "0.2.0",
+  "contract": "0.2",
+  "interaction": "tool_episode",
+  "description": "Flerstegs verktygsmiljö för förskollärare: anmäl specialkost till köket för incheckade barn och skicka frånvaropåminnelse vid oanmäld frånvaro (2343-07).",
+  "data_license": "Apache-2.0",
+  "data_source": "synthetic procedural generator grounded in naiss-se/swedish-personas-v3",
+  "qualification": {"contract": "pending", "L1": "pending", "L2": "pending", "L3": "pending"},
+  "resources": {"contract": "CPU, standard library", "rollouts": "any OpenAI-compatible chat model (svrl.rollout)"},
+  "splits": "SHA-256-derived train/dev/eval namespaces + UUID-hash persona isolation",
+  "answer_type": null
+}

@@ -344,6 +344,34 @@
   ],
   "environments": [
     {
+      "id": "affarsjurist_avtalsgranskning_klausul",
+      "title": "Avtalsgranskning och klausulkontroll för affärsjurist",
+      "area": "legal",
+      "capability": "execute",
+      "ssyk_code": "2614",
+      "isced_f": "0421",
+      "archetype": "tool_workflow",
+      "language": "sv",
+      "version": "0.2.0",
+      "contract": "0.2",
+      "interaction": "tool_episode",
+      "description": "Flerstegs verktygsmiljö för affärsjurist: granska ansvarsbegränsning, betalningsvillkor, PUB-avtal och lagval samt flagga avvikelser för omförhandling (2614-01).",
+      "data_license": "Apache-2.0",
+      "data_source": "synthetic procedural generator grounded in naiss-se/swedish-personas-v3",
+      "qualification": {
+        "contract": "pending",
+        "L1": "pending",
+        "L2": "pending",
+        "L3": "pending"
+      },
+      "resources": {
+        "contract": "CPU, standard library",
+        "rollouts": "any OpenAI-compatible chat model (svrl.rollout)"
+      },
+      "splits": "SHA-256-derived train/dev/eval namespaces + UUID-hash persona isolation",
+      "answer_type": null
+    },
+    {
       "id": "aldreomsorg_enhetschef_vikarie",
       "title": "Helgbemanning och vikarielönekostnad i äldreomsorg",
       "area": "hr",
@@ -356,6 +384,34 @@
       "contract": "0.2",
       "interaction": "typed_answer",
       "description": "Fördela obemannade helgtimmar på intern vikariepool och bemanningsföretag och beräkna totalkostnad (1532-01).",
+      "data_license": "Apache-2.0",
+      "data_source": "synthetic procedural generator grounded in naiss-se/swedish-personas-v3",
+      "qualification": {
+        "contract": "pending",
+        "L1": "pending",
+        "L2": "pending",
+        "L3": "pending"
+      },
+      "resources": {
+        "contract": "CPU, standard library",
+        "rollouts": "any OpenAI-compatible chat model (svrl.rollout)"
+      },
+      "splits": "SHA-256-derived train/dev/eval namespaces + UUID-hash persona isolation",
+      "answer_type": "mapping"
+    },
+    {
+      "id": "anestesi_sjukskoterska_fasta_asa",
+      "title": "Preoperativ fastekontroll och ASA-bedömning",
+      "area": "healthcare",
+      "capability": "verify",
+      "ssyk_code": "2223",
+      "isced_f": "0913",
+      "archetype": "typed_calculation_decision",
+      "language": "sv",
+      "version": "0.2.0",
+      "contract": "0.2",
+      "interaction": "typed_answer",
+      "description": "Kontrollera preoperativa fastetider (6h/2h), ASA-klass och luftvägsrisk för elektiv narkos (2223-06).",
       "data_license": "Apache-2.0",
       "data_source": "synthetic procedural generator grounded in naiss-se/swedish-personas-v3",
       "qualification": {
@@ -540,6 +596,34 @@
       "answer_type": "mapping"
     },
     {
+      "id": "audionom_horselkurva_pta4",
+      "title": "Tonaudiometri (PTA4) och hörapparatindikation",
+      "area": "healthcare",
+      "capability": "calculate",
+      "ssyk_code": "2283",
+      "isced_f": "0916",
+      "archetype": "typed_calculation_decision",
+      "language": "sv",
+      "version": "0.2.0",
+      "contract": "0.2",
+      "interaction": "typed_answer",
+      "description": "Beräkna tonmedelvärde (PTA4) vid 500–4000 Hz, klassificera hörselnedsättning och bedöm hörapparatindikation (2283-08).",
+      "data_license": "Apache-2.0",
+      "data_source": "synthetic procedural generator grounded in naiss-se/swedish-personas-v3",
+      "qualification": {
+        "contract": "pending",
+        "L1": "pending",
+        "L2": "pending",
+        "L3": "pending"
+      },
+      "resources": {
+        "contract": "CPU, standard library",
+        "rollouts": "any OpenAI-compatible chat model (svrl.rollout)"
+      },
+      "splits": "SHA-256-derived train/dev/eval namespaces + UUID-hash persona isolation",
+      "answer_type": "mapping"
+    },
+    {
       "id": "bank_bolan_amorteringskrav",
       "title": "Svenskt bolån: amorteringskrav och månadsamortering",
       "area": "accounting",
@@ -608,6 +692,34 @@
       "contract": "0.2",
       "interaction": "typed_answer",
       "description": "Beräkna PEWS-poäng inklusive inhalationstillägg och välj klinisk åtgärdsnivå på barnavdelning (2232-02).",
+      "data_license": "Apache-2.0",
+      "data_source": "synthetic procedural generator grounded in naiss-se/swedish-personas-v3",
+      "qualification": {
+        "contract": "pending",
+        "L1": "pending",
+        "L2": "pending",
+        "L3": "pending"
+      },
+      "resources": {
+        "contract": "CPU, standard library",
+        "rollouts": "any OpenAI-compatible chat model (svrl.rollout)"
+      },
+      "splits": "SHA-256-derived train/dev/eval namespaces + UUID-hash persona isolation",
+      "answer_type": "mapping"
+    },
+    {
+      "id": "bartender_alkohollag_svinn",
+      "title": "Barinventering och svinnanalys mot kassasystem",
+      "area": "hospitality",
+      "capability": "calculate",
+      "ssyk_code": "5132",
+      "isced_f": "1013",
+      "archetype": "typed_calculation_decision",
+      "language": "sv",
+      "version": "0.2.0",
+      "contract": "0.2",
+      "interaction": "typed_answer",
+      "description": "Beräkna förbrukning, svinn i centiliter och procent mot kassaförsäljning samt avgör utredningsbehov i bar (5132-08).",
       "data_license": "Apache-2.0",
       "data_source": "synthetic procedural generator grounded in naiss-se/swedish-personas-v3",
       "qualification": {
@@ -820,6 +932,34 @@
       "answer_type": "mapping"
     },
     {
+      "id": "brandman_utrustning_kontroll",
+      "title": "Skiftkontroll av räddningsutrustning på brandstation",
+      "area": "public_safety",
+      "capability": "execute",
+      "ssyk_code": "5411",
+      "isced_f": "1032",
+      "archetype": "tool_workflow",
+      "language": "sv",
+      "version": "0.2.0",
+      "contract": "0.2",
+      "interaction": "tool_episode",
+      "description": "Flerstegs verktygsmiljö för brandman: kontrollera tryck, batteri, besiktning och funktion på rökdykarutrustning, värmekameror och hydraulverktyg (5411-07).",
+      "data_license": "Apache-2.0",
+      "data_source": "synthetic procedural generator grounded in naiss-se/swedish-personas-v3",
+      "qualification": {
+        "contract": "pending",
+        "L1": "pending",
+        "L2": "pending",
+        "L3": "pending"
+      },
+      "resources": {
+        "contract": "CPU, standard library",
+        "rollouts": "any OpenAI-compatible chat model (svrl.rollout)"
+      },
+      "splits": "SHA-256-derived train/dev/eval namespaces + UUID-hash persona isolation",
+      "answer_type": null
+    },
+    {
       "id": "bud_rutt_lastkapacitet",
       "title": "Lastplanering för budbil under vikt- och prioritetskrav",
       "area": "logistics",
@@ -972,6 +1112,90 @@
       "contract": "0.2",
       "interaction": "typed_answer",
       "description": "Pröva svensk bygglovsansökan mot detaljplan (BYA-procent, nockhöjd, tomtgräns med/utan grannmedgivande och prickmark).",
+      "data_license": "Apache-2.0",
+      "data_source": "synthetic procedural generator grounded in naiss-se/swedish-personas-v3",
+      "qualification": {
+        "contract": "pending",
+        "L1": "pending",
+        "L2": "pending",
+        "L3": "pending"
+      },
+      "resources": {
+        "contract": "CPU, standard library",
+        "rollouts": "any OpenAI-compatible chat model (svrl.rollout)"
+      },
+      "splits": "SHA-256-derived train/dev/eval namespaces + UUID-hash persona isolation",
+      "answer_type": "mapping"
+    },
+    {
+      "id": "civilingenjor_bygg_snolast",
+      "title": "Snölastberäkning på tak enligt Eurokod",
+      "area": "construction",
+      "capability": "calculate",
+      "ssyk_code": "2142",
+      "isced_f": "0714",
+      "archetype": "typed_calculation_decision",
+      "language": "sv",
+      "version": "0.2.0",
+      "contract": "0.2",
+      "interaction": "typed_answer",
+      "description": "Beräkna karakteristisk taksnölast (kN/m²) och total snölast (kN) enligt SS-EN 1991-1-3 (2142-01).",
+      "data_license": "Apache-2.0",
+      "data_source": "synthetic procedural generator grounded in naiss-se/swedish-personas-v3",
+      "qualification": {
+        "contract": "pending",
+        "L1": "pending",
+        "L2": "pending",
+        "L3": "pending"
+      },
+      "resources": {
+        "contract": "CPU, standard library",
+        "rollouts": "any OpenAI-compatible chat model (svrl.rollout)"
+      },
+      "splits": "SHA-256-derived train/dev/eval namespaces + UUID-hash persona isolation",
+      "answer_type": "mapping"
+    },
+    {
+      "id": "civilingenjor_el_effektfaktor",
+      "title": "Effektfaktor och faskompensering i elkraftsnät",
+      "area": "engineering",
+      "capability": "calculate",
+      "ssyk_code": "2143",
+      "isced_f": "0714",
+      "archetype": "typed_calculation_decision",
+      "language": "sv",
+      "version": "0.2.0",
+      "contract": "0.2",
+      "interaction": "typed_answer",
+      "description": "Beräkna skenbar effekt (kVA), effektfaktor (cos φ) och faskompenseringsbehov för industrimatning (2143-01).",
+      "data_license": "Apache-2.0",
+      "data_source": "synthetic procedural generator grounded in naiss-se/swedish-personas-v3",
+      "qualification": {
+        "contract": "pending",
+        "L1": "pending",
+        "L2": "pending",
+        "L3": "pending"
+      },
+      "resources": {
+        "contract": "CPU, standard library",
+        "rollouts": "any OpenAI-compatible chat model (svrl.rollout)"
+      },
+      "splits": "SHA-256-derived train/dev/eval namespaces + UUID-hash persona isolation",
+      "answer_type": "mapping"
+    },
+    {
+      "id": "civilingenjor_maskin_skjuvspanning",
+      "title": "Skjuvspänning och säkerhetsfaktor i skruvförband",
+      "area": "engineering",
+      "capability": "calculate",
+      "ssyk_code": "2144",
+      "isced_f": "0714",
+      "archetype": "typed_calculation_decision",
+      "language": "sv",
+      "version": "0.2.0",
+      "contract": "0.2",
+      "interaction": "typed_answer",
+      "description": "Beräkna skjuvspänning (MPa), säkerhetsfaktor och godkännande för ett skjuvbelastat skruvförband (2144-01).",
       "data_license": "Apache-2.0",
       "data_source": "synthetic procedural generator grounded in naiss-se/swedish-personas-v3",
       "qualification": {
@@ -1153,6 +1377,34 @@
       "answer_type": "mapping"
     },
     {
+      "id": "driftchef_bygg_kma_avvikelse",
+      "title": "KMA-uppföljning och prognosavvikelse i byggprojekt",
+      "area": "construction",
+      "capability": "verify",
+      "ssyk_code": "1362",
+      "isced_f": "0413",
+      "archetype": "typed_calculation_decision",
+      "language": "sv",
+      "version": "0.2.0",
+      "contract": "0.2",
+      "interaction": "typed_answer",
+      "description": "Beräkna slutkostnadsprognosens avvikelse (%) och avgör om skyddsstopp eller eskalerad ekonomistyrning krävs i byggentreprenad (1362-02).",
+      "data_license": "Apache-2.0",
+      "data_source": "synthetic procedural generator grounded in naiss-se/swedish-personas-v3",
+      "qualification": {
+        "contract": "pending",
+        "L1": "pending",
+        "L2": "pending",
+        "L3": "pending"
+      },
+      "resources": {
+        "contract": "CPU, standard library",
+        "rollouts": "any OpenAI-compatible chat model (svrl.rollout)"
+      },
+      "splits": "SHA-256-derived train/dev/eval namespaces + UUID-hash persona isolation",
+      "answer_type": "mapping"
+    },
+    {
       "id": "drifttekniker_vattenverk_scada",
       "title": "Dricksvattenkontroll i SCADA (Livsmedelsverket)",
       "area": "manufacturing",
@@ -1207,6 +1459,34 @@
       },
       "splits": "SHA-256-derived train/dev/eval namespaces + UUID-hash persona isolation",
       "answer_type": null
+    },
+    {
+      "id": "ekonomichef_likviditet_kassalikviditet",
+      "title": "Kassalikviditet och bankkovenant i månadsbokslut",
+      "area": "finance",
+      "capability": "calculate",
+      "ssyk_code": "1212",
+      "isced_f": "0413",
+      "archetype": "typed_calculation_decision",
+      "language": "sv",
+      "version": "0.2.0",
+      "contract": "0.2",
+      "interaction": "typed_answer",
+      "description": "Beräkna kassalikviditet och balanslikviditet (exkl./inkl. varulager) samt kontrollera bankens lånekovenant (1212-01).",
+      "data_license": "Apache-2.0",
+      "data_source": "synthetic procedural generator grounded in naiss-se/swedish-personas-v3",
+      "qualification": {
+        "contract": "pending",
+        "L1": "pending",
+        "L2": "pending",
+        "L3": "pending"
+      },
+      "resources": {
+        "contract": "CPU, standard library",
+        "rollouts": "any OpenAI-compatible chat model (svrl.rollout)"
+      },
+      "splits": "SHA-256-derived train/dev/eval namespaces + UUID-hash persona isolation",
+      "answer_type": "mapping"
     },
     {
       "id": "ekonomiskt_bistand",
@@ -1459,6 +1739,34 @@
       },
       "splits": "SHA-256-derived train/dev/eval namespaces + UUID-hash persona isolation",
       "answer_type": "money"
+    },
+    {
+      "id": "forskola_narvaro_allergi_tavla",
+      "title": "Morgoninskrivning och specialkost på förskola",
+      "area": "education",
+      "capability": "execute",
+      "ssyk_code": "2343",
+      "isced_f": "0113",
+      "archetype": "tool_workflow",
+      "language": "sv",
+      "version": "0.2.0",
+      "contract": "0.2",
+      "interaction": "tool_episode",
+      "description": "Flerstegs verktygsmiljö för förskollärare: anmäl specialkost till köket för incheckade barn och skicka frånvaropåminnelse vid oanmäld frånvaro (2343-07).",
+      "data_license": "Apache-2.0",
+      "data_source": "synthetic procedural generator grounded in naiss-se/swedish-personas-v3",
+      "qualification": {
+        "contract": "pending",
+        "L1": "pending",
+        "L2": "pending",
+        "L3": "pending"
+      },
+      "resources": {
+        "contract": "CPU, standard library",
+        "rollouts": "any OpenAI-compatible chat model (svrl.rollout)"
+      },
+      "splits": "SHA-256-derived train/dev/eval namespaces + UUID-hash persona isolation",
+      "answer_type": null
     },
     {
       "id": "forskola_narvaro_bemanning",
@@ -1819,6 +2127,34 @@
       "answer_type": null
     },
     {
+      "id": "iva_sjukskoterska_infusion_ml_h",
+      "title": "Infusionshastighet och maxdos på IVA",
+      "area": "healthcare",
+      "capability": "calculate",
+      "ssyk_code": "2228",
+      "isced_f": "0913",
+      "archetype": "typed_calculation_decision",
+      "language": "sv",
+      "version": "0.2.0",
+      "contract": "0.2",
+      "interaction": "typed_answer",
+      "description": "Beräkna sprutpumpens infusionshastighet (ml/h) från mcg/kg/min, vikt och mg/ml samt kontrollera maxgräns på IVA (2228-04).",
+      "data_license": "Apache-2.0",
+      "data_source": "synthetic procedural generator grounded in naiss-se/swedish-personas-v3",
+      "qualification": {
+        "contract": "pending",
+        "L1": "pending",
+        "L2": "pending",
+        "L3": "pending"
+      },
+      "resources": {
+        "contract": "CPU, standard library",
+        "rollouts": "any OpenAI-compatible chat model (svrl.rollout)"
+      },
+      "splits": "SHA-256-derived train/dev/eval namespaces + UUID-hash persona isolation",
+      "answer_type": "mapping"
+    },
+    {
       "id": "journalist_pressetik_faktakoll",
       "title": "Pressetisk publiceringsbedömning och faktakoll",
       "area": "media",
@@ -1929,6 +2265,34 @@
       },
       "splits": "SHA-256-derived train/dev/eval namespaces + UUID-hash persona isolation",
       "answer_type": "mapping"
+    },
+    {
+      "id": "kontorsreception_besokare_passerkort",
+      "title": "Besökshantering och passerkort i kontorsreception",
+      "area": "office",
+      "capability": "execute",
+      "ssyk_code": "4225",
+      "isced_f": "0415",
+      "archetype": "tool_workflow",
+      "language": "sv",
+      "version": "0.2.0",
+      "contract": "0.2",
+      "interaction": "tool_episode",
+      "description": "Flerstegs verktygsmiljö för kontorsreceptionist: verifiera legitimation och värdbekräftelse, utfärda rätt typ av passerkort eller avvisa besökare (4225-04).",
+      "data_license": "Apache-2.0",
+      "data_source": "synthetic procedural generator grounded in naiss-se/swedish-personas-v3",
+      "qualification": {
+        "contract": "pending",
+        "L1": "pending",
+        "L2": "pending",
+        "L3": "pending"
+      },
+      "resources": {
+        "contract": "CPU, standard library",
+        "rollouts": "any OpenAI-compatible chat model (svrl.rollout)"
+      },
+      "splits": "SHA-256-derived train/dev/eval namespaces + UUID-hash persona isolation",
+      "answer_type": null
     },
     {
       "id": "kriminalvard_villkorlig_frigivning",
@@ -2484,6 +2848,34 @@
       "answer_type": "mapping"
     },
     {
+      "id": "operationssjukskoterska_instrument_rakning",
+      "title": "Kontrollräkning av torkdukar och instrument på operation",
+      "area": "healthcare",
+      "capability": "verify",
+      "ssyk_code": "2231",
+      "isced_f": "0913",
+      "archetype": "typed_calculation_decision",
+      "language": "sv",
+      "version": "0.2.0",
+      "contract": "0.2",
+      "interaction": "typed_answer",
+      "description": "Stäm av startantal, tillagda och sluträknade torkdukar, kompresser och nålar inför sårförslutning (2231-05).",
+      "data_license": "Apache-2.0",
+      "data_source": "synthetic procedural generator grounded in naiss-se/swedish-personas-v3",
+      "qualification": {
+        "contract": "pending",
+        "L1": "pending",
+        "L2": "pending",
+        "L3": "pending"
+      },
+      "resources": {
+        "contract": "CPU, standard library",
+        "rollouts": "any OpenAI-compatible chat model (svrl.rollout)"
+      },
+      "splits": "SHA-256-derived train/dev/eval namespaces + UUID-hash persona isolation",
+      "answer_type": "mapping"
+    },
+    {
       "id": "ordersamordnare_leveransdatum",
       "title": "Leveransdatum i svenska arbetsdagar (ordersamordning)",
       "area": "logistics",
@@ -2685,6 +3077,34 @@
       "contract": "0.2",
       "interaction": "typed_answer",
       "description": "Kontrollera uppmätta komponenter mot nominellt mått ± tolerans och besluta godkänd, omsortering eller kassera.",
+      "data_license": "Apache-2.0",
+      "data_source": "synthetic procedural generator grounded in naiss-se/swedish-personas-v3",
+      "qualification": {
+        "contract": "pending",
+        "L1": "pending",
+        "L2": "pending",
+        "L3": "pending"
+      },
+      "resources": {
+        "contract": "CPU, standard library",
+        "rollouts": "any OpenAI-compatible chat model (svrl.rollout)"
+      },
+      "splits": "SHA-256-derived train/dev/eval namespaces + UUID-hash persona isolation",
+      "answer_type": "mapping"
+    },
+    {
+      "id": "produktionstekniker_oee_flaskhals",
+      "title": "OEE-analys och flaskhalsidentifiering i produktion",
+      "area": "manufacturing",
+      "capability": "calculate",
+      "ssyk_code": "3111",
+      "isced_f": "0715",
+      "archetype": "typed_calculation_decision",
+      "language": "sv",
+      "version": "0.2.0",
+      "contract": "0.2",
+      "interaction": "typed_answer",
+      "description": "Beräkna OEE (Tillgänglighet × Prestanda × Kvalitet) och identifiera produktionslinans största förlustfaktor (3111-01).",
       "data_license": "Apache-2.0",
       "data_source": "synthetic procedural generator grounded in naiss-se/swedish-personas-v3",
       "qualification": {
@@ -2981,6 +3401,34 @@
       "answer_type": null
     },
     {
+      "id": "skolskoterska_vaccination_samtycke",
+      "title": "Skolvaccination och vårdnadshavarsamtycke",
+      "area": "healthcare",
+      "capability": "verify",
+      "ssyk_code": "2233",
+      "isced_f": "0913",
+      "archetype": "typed_calculation_decision",
+      "language": "sv",
+      "version": "0.2.0",
+      "contract": "0.2",
+      "interaction": "typed_answer",
+      "description": "Kontrollera vårdnadshavares samtycke, febergräns och allergikontraindikation inför skolvaccination (2233-05).",
+      "data_license": "Apache-2.0",
+      "data_source": "synthetic procedural generator grounded in naiss-se/swedish-personas-v3",
+      "qualification": {
+        "contract": "pending",
+        "L1": "pending",
+        "L2": "pending",
+        "L3": "pending"
+      },
+      "resources": {
+        "contract": "CPU, standard library",
+        "rollouts": "any OpenAI-compatible chat model (svrl.rollout)"
+      },
+      "splits": "SHA-256-derived train/dev/eval namespaces + UUID-hash persona isolation",
+      "answer_type": "mapping"
+    },
+    {
       "id": "skotare_suicid_tillsyn_intervall",
       "title": "Kontroll av tillsynsintervall i psykiatrisk slutenvård",
       "area": "administration",
@@ -3258,6 +3706,34 @@
       "answer_type": "mapping"
     },
     {
+      "id": "tandlakare_remiss_akut_bokning",
+      "title": "Tandvårdstriage: akuttid, remiss och bokning",
+      "area": "healthcare",
+      "capability": "execute",
+      "ssyk_code": "2260",
+      "isced_f": "0911",
+      "archetype": "tool_workflow",
+      "language": "sv",
+      "version": "0.2.0",
+      "contract": "0.2",
+      "interaction": "tool_episode",
+      "description": "Flerstegs verktygsmiljö för tandläkare: triagera inkomna patienter till akuttid, specialistremiss eller ordinarie bokning (2260-02).",
+      "data_license": "Apache-2.0",
+      "data_source": "synthetic procedural generator grounded in naiss-se/swedish-personas-v3",
+      "qualification": {
+        "contract": "pending",
+        "L1": "pending",
+        "L2": "pending",
+        "L3": "pending"
+      },
+      "resources": {
+        "contract": "CPU, standard library",
+        "rollouts": "any OpenAI-compatible chat model (svrl.rollout)"
+      },
+      "splits": "SHA-256-derived train/dev/eval namespaces + UUID-hash persona isolation",
+      "answer_type": null
+    },
+    {
       "id": "tandskoterska_steril_autoklav",
       "title": "Autoklavkontroll och sterilgodsfrisläppning i tandvård",
       "area": "manufacturing",
@@ -3270,6 +3746,34 @@
       "contract": "0.2",
       "interaction": "typed_answer",
       "description": "Granska autoklavkörningar mot temperatur-, tryck-, hålltids- och indikatorkrav i svensk tandvård (5350-04).",
+      "data_license": "Apache-2.0",
+      "data_source": "synthetic procedural generator grounded in naiss-se/swedish-personas-v3",
+      "qualification": {
+        "contract": "pending",
+        "L1": "pending",
+        "L2": "pending",
+        "L3": "pending"
+      },
+      "resources": {
+        "contract": "CPU, standard library",
+        "rollouts": "any OpenAI-compatible chat model (svrl.rollout)"
+      },
+      "splits": "SHA-256-derived train/dev/eval namespaces + UUID-hash persona isolation",
+      "answer_type": "mapping"
+    },
+    {
+      "id": "tandtekniker_krona_material_tid",
+      "title": "Tandteknisk produktionskalkyl för kronor och broar",
+      "area": "healthcare",
+      "capability": "calculate",
+      "ssyk_code": "3214",
+      "isced_f": "0914",
+      "archetype": "typed_calculation_decision",
+      "language": "sv",
+      "version": "0.2.0",
+      "contract": "0.2",
+      "interaction": "typed_answer",
+      "description": "Beräkna total produktionstid inkl. sintring, material- och teknikerkostnad samt leveranskapacitet på tandtekniskt labb (3214-01).",
       "data_license": "Apache-2.0",
       "data_source": "synthetic procedural generator grounded in naiss-se/swedish-personas-v3",
       "qualification": {
@@ -3426,6 +3930,34 @@
       "answer_type": "mapping"
     },
     {
+      "id": "underskoterska_mottagning_ekg_triage",
+      "title": "Mottagningstriage och EKG-indikation",
+      "area": "healthcare",
+      "capability": "verify",
+      "ssyk_code": "5324",
+      "isced_f": "0921",
+      "archetype": "typed_calculation_decision",
+      "language": "sv",
+      "version": "0.2.0",
+      "contract": "0.2",
+      "interaction": "typed_answer",
+      "description": "Avgör EKG-indikation och mottagningsprioritet utifrån SpO2, puls och bröstsmärta (5324-03).",
+      "data_license": "Apache-2.0",
+      "data_source": "synthetic procedural generator grounded in naiss-se/swedish-personas-v3",
+      "qualification": {
+        "contract": "pending",
+        "L1": "pending",
+        "L2": "pending",
+        "L3": "pending"
+      },
+      "resources": {
+        "contract": "CPU, standard library",
+        "rollouts": "any OpenAI-compatible chat model (svrl.rollout)"
+      },
+      "splits": "SHA-256-derived train/dev/eval namespaces + UUID-hash persona isolation",
+      "answer_type": "mapping"
+    },
+    {
       "id": "universitet_hp_examination",
       "title": "Högskoleexamination: intjänade hp och kursbetyg (Ladok)",
       "area": "education",
@@ -3522,6 +4054,34 @@
       "contract": "0.2",
       "interaction": "typed_answer",
       "description": "Summera 24-timmars vätsketillförsel, förluster, nettobalans i mL och klinisk varningsflagga på vårdavdelning (5323-04).",
+      "data_license": "Apache-2.0",
+      "data_source": "synthetic procedural generator grounded in naiss-se/swedish-personas-v3",
+      "qualification": {
+        "contract": "pending",
+        "L1": "pending",
+        "L2": "pending",
+        "L3": "pending"
+      },
+      "resources": {
+        "contract": "CPU, standard library",
+        "rollouts": "any OpenAI-compatible chat model (svrl.rollout)"
+      },
+      "splits": "SHA-256-derived train/dev/eval namespaces + UUID-hash persona isolation",
+      "answer_type": "mapping"
+    },
+    {
+      "id": "vardbitrade_hygien_tvatt_schema",
+      "title": "Hygien- och besökstidsplanering i hemtjänst",
+      "area": "healthcare",
+      "capability": "calculate",
+      "ssyk_code": "5330",
+      "isced_f": "0913",
+      "archetype": "typed_calculation_decision",
+      "language": "sv",
+      "version": "0.2.0",
+      "contract": "0.2",
+      "interaction": "typed_answer",
+      "description": "Beräkna total insats- och förflyttningstid för ett hemtjänstpass samt bedöm övertid och omfördelningsbehov (5330-05).",
       "data_license": "Apache-2.0",
       "data_source": "synthetic procedural generator grounded in naiss-se/swedish-personas-v3",
       "qualification": {
@@ -7503,5 +8063,5 @@
       "issue_url": "https://github.com/BirgerMoell/svenska-rl/issues/102"
     }
   ],
-  "source_sha256": "b9b03b2605b55f72973088f554c7707ebc78a913b89c3be33fa0501079b26d7a"
+  "source_sha256": "f46beb9d303624c7b8c792940fd07cd86b7f35b20201c6646145cb3fdc2531b7"
 }

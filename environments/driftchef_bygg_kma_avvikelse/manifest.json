@@ -1,0 +1,20 @@
+{
+  "id": "driftchef_bygg_kma_avvikelse",
+  "title": "KMA-uppföljning och prognosavvikelse i byggprojekt",
+  "area": "construction",
+  "capability": "verify",
+  "ssyk_code": "1362",
+  "isced_f": "0413",
+  "archetype": "typed_calculation_decision",
+  "language": "sv",
+  "version": "0.2.0",
+  "contract": "0.2",
+  "interaction": "typed_answer",
+  "description": "Beräkna slutkostnadsprognosens avvikelse (%) och avgör om skyddsstopp eller eskalerad ekonomistyrning krävs i byggentreprenad (1362-02).",
+  "data_license": "Apache-2.0",
+  "data_source": "synthetic procedural generator grounded in naiss-se/swedish-personas-v3",
+  "qualification": {"contract": "pending", "L1": "pending", "L2": "pending", "L3": "pending"},
+  "resources": {"contract": "CPU, standard library", "rollouts": "any OpenAI-compatible chat model (svrl.rollout)"},
+  "splits": "SHA-256-derived train/dev/eval namespaces + UUID-hash persona isolation",
+  "answer_type": "mapping"
+}
