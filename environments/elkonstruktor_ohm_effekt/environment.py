@@ -15,11 +15,11 @@ OHM_RULES = """Regler för seriekopplad DC-krets (Ohms lag):
 2. Ström i milliampere (`strom_ma`) = `(U / R_tot) × 1000`, avrundat till närmaste heltal mA (0,5 uppåt).
 3. Effektutveckling i hela kretsen i milliwatt (`effekt_mw`) = `(U × U / R_tot) × 1000`, avrundat till närmaste heltal mW (0,5 uppåt).
 4. Minsta godkända standardeffekttålighet (`motstandsklass`, med minst 2× säkerhetsmarginal, dvs. `klass_mw >= 2 × effekt_mw`):
-   - `250 mW` -> `"0.25W"` | `500 mW` -> `"0.5W"` | `1000 mW` -> `"1W"` | `2000 mW` -> `"2W"` | `5000 mW` -> `"5W"`.
+   - `250 mW` -> `"0.25W"` | `500 mW` -> `"0.5W"` | `1000 mW` -> `"1W"` | `2000 mW` -> `"2W"` | `5000 mW` -> `"5W"` | `10000 mW` -> `"10W"`.
 Returnera ett JSON-objekt med nycklarna `"strom_ma"` (heltal), `"effekt_mw"` (heltal) och `"motstandsklass"`.
 """
 
-RATINGS = [(250, "0.25W"), (500, "0.5W"), (1000, "1W"), (2000, "2W"), (5000, "5W")]
+RATINGS = [(250, "0.25W"), (500, "0.5W"), (1000, "1W"), (2000, "2W"), (5000, "5W"), (10000, "10W")]
 
 
 class ElkonstruktorOhmEffekt(TypedEnvironment):
