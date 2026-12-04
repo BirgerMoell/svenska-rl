@@ -1,0 +1,20 @@
+{
+  "id": "butikschef_bemanning_timbudget",
+  "title": "Bemanningsplan, lunchavdrag och timbudget i butik",
+  "area": "hr",
+  "capability": "calculate",
+  "ssyk_code": "5221",
+  "isced_f": "0416",
+  "archetype": "typed_calculation_decision",
+  "language": "sv",
+  "version": "0.2.0",
+  "contract": "0.2",
+  "interaction": "typed_answer",
+  "description": "Beräkna betalda arbetstimmar efter obetald lunchrast, avvikelse mot timbudget och antal anställda över 40 h/vecka (5221-01).",
+  "data_license": "Apache-2.0",
+  "data_source": "synthetic procedural generator grounded in naiss-se/swedish-personas-v3",
+  "qualification": {"contract": "pending", "L1": "pending", "L2": "pending", "L3": "pending"},
+  "resources": {"contract": "CPU, standard library", "rollouts": "any OpenAI-compatible chat model (svrl.rollout)"},
+  "splits": "SHA-256-derived train/dev/eval namespaces + UUID-hash persona isolation",
+  "answer_type": "mapping"
+}

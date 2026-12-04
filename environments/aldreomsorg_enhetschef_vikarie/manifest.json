@@ -1,0 +1,20 @@
+{
+  "id": "aldreomsorg_enhetschef_vikarie",
+  "title": "Helgbemanning och vikarielönekostnad i äldreomsorg",
+  "area": "hr",
+  "capability": "plan",
+  "ssyk_code": "1532",
+  "isced_f": "0923",
+  "archetype": "typed_calculation_decision",
+  "language": "sv",
+  "version": "0.2.0",
+  "contract": "0.2",
+  "interaction": "typed_answer",
+  "description": "Fördela obemannade helgtimmar på intern vikariepool och bemanningsföretag och beräkna totalkostnad (1532-01).",
+  "data_license": "Apache-2.0",
+  "data_source": "synthetic procedural generator grounded in naiss-se/swedish-personas-v3",
+  "qualification": {"contract": "pending", "L1": "pending", "L2": "pending", "L3": "pending"},
+  "resources": {"contract": "CPU, standard library", "rollouts": "any OpenAI-compatible chat model (svrl.rollout)"},
+  "splits": "SHA-256-derived train/dev/eval namespaces + UUID-hash persona isolation",
+  "answer_type": "mapping"
+}
