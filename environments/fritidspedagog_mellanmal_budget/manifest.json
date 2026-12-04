@@ -1,0 +1,20 @@
+{
+  "id": "fritidspedagog_mellanmal_budget",
+  "title": "Mellanmåls- och veckobudget på fritidshem",
+  "area": "education",
+  "capability": "calculate",
+  "ssyk_code": "2342",
+  "isced_f": "0113",
+  "archetype": "typed_calculation_decision",
+  "language": "sv",
+  "version": "0.2.0",
+  "contract": "0.2",
+  "interaction": "typed_answer",
+  "description": "Beräkna veckans totalkostnad för mellanmål med ordinarie kost och specialkost samt avgör budgetutfall på fritidshem (2342-02).",
+  "data_license": "Apache-2.0",
+  "data_source": "synthetic procedural generator grounded in naiss-se/swedish-personas-v3",
+  "qualification": {"contract": "pending", "L1": "pending", "L2": "pending", "L3": "pending"},
+  "resources": {"contract": "CPU, standard library", "rollouts": "any OpenAI-compatible chat model (svrl.rollout)"},
+  "splits": "SHA-256-derived train/dev/eval namespaces + UUID-hash persona isolation",
+  "answer_type": "mapping"
+}
