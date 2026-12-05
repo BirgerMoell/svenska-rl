@@ -932,6 +932,34 @@
       "answer_type": "mapping"
     },
     {
+      "id": "brandingenjor_tillsyn_forelaggande",
+      "title": "Brandskyddstillsyn (LSO): föreläggande, vite och nyttjandeförbud",
+      "area": "public_safety",
+      "capability": "execute",
+      "ssyk_code": "3355",
+      "isced_f": "0421",
+      "archetype": "tool_workflow",
+      "language": "sv",
+      "version": "0.2.0",
+      "contract": "0.2",
+      "interaction": "tool_episode",
+      "description": "Djup 8-verktygsmiljö för brandingenjör: korsgranska LSO-inspektionsprotokoll, bygglovets maxantal och tidigare förelägganden för beslut om föreläggande, vite eller nyttjandeförbud (3355-10).",
+      "data_license": "Apache-2.0",
+      "data_source": "synthetic procedural generator grounded in naiss-se/swedish-personas-v3",
+      "qualification": {
+        "contract": "pending",
+        "L1": "pending",
+        "L2": "pending",
+        "L3": "pending"
+      },
+      "resources": {
+        "contract": "CPU, standard library",
+        "rollouts": "any OpenAI-compatible chat model (svrl.rollout)"
+      },
+      "splits": "SHA-256-derived train/dev/eval namespaces + UUID-hash persona isolation",
+      "answer_type": null
+    },
+    {
       "id": "brandman_utrustning_kontroll",
       "title": "Skiftkontroll av räddningsutrustning på brandstation",
       "area": "public_safety",
@@ -1741,6 +1769,34 @@
       "answer_type": "money"
     },
     {
+      "id": "forsakring_underwriting_risk",
+      "title": "Försäkringsunderwriting: riskregister, skadehistorik och tariff",
+      "area": "finance",
+      "capability": "execute",
+      "ssyk_code": "3321",
+      "isced_f": "0416",
+      "archetype": "tool_workflow",
+      "language": "sv",
+      "version": "0.2.0",
+      "contract": "0.2",
+      "interaction": "tool_episode",
+      "description": "Djup 7-verktygsmiljö för försäkringsrådgivare/underwriter: korsgranska skadehistorik, betalningsanmärkningar, översvämningszon, brandlarm och produkt-tariff (3321-03).",
+      "data_license": "Apache-2.0",
+      "data_source": "synthetic procedural generator grounded in naiss-se/swedish-personas-v3",
+      "qualification": {
+        "contract": "pending",
+        "L1": "pending",
+        "L2": "pending",
+        "L3": "pending"
+      },
+      "resources": {
+        "contract": "CPU, standard library",
+        "rollouts": "any OpenAI-compatible chat model (svrl.rollout)"
+      },
+      "splits": "SHA-256-derived train/dev/eval namespaces + UUID-hash persona isolation",
+      "answer_type": null
+    },
+    {
       "id": "forskola_narvaro_allergi_tavla",
       "title": "Morgoninskrivning och specialkost på förskola",
       "area": "education",
@@ -1977,6 +2033,34 @@
       "contract": "0.2",
       "interaction": "tool_episode",
       "description": "Flerstegs verktygsmiljö för svensk hemtjänst: journalför utförda insatser med rätt insatskod och eskalera akuta/normala kliniska avvikelser till sjuksköterska.",
+      "data_license": "Apache-2.0",
+      "data_source": "synthetic procedural generator grounded in naiss-se/swedish-personas-v3",
+      "qualification": {
+        "contract": "pending",
+        "L1": "pending",
+        "L2": "pending",
+        "L3": "pending"
+      },
+      "resources": {
+        "contract": "CPU, standard library",
+        "rollouts": "any OpenAI-compatible chat model (svrl.rollout)"
+      },
+      "splits": "SHA-256-derived train/dev/eval namespaces + UUID-hash persona isolation",
+      "answer_type": null
+    },
+    {
+      "id": "hotell_bokning_rum_uppgradering",
+      "title": "Hotellreception: rumstilldelning, allergier och VIP-uppgradering",
+      "area": "hospitality",
+      "capability": "execute",
+      "ssyk_code": "4224",
+      "isced_f": "0415",
+      "archetype": "tool_workflow",
+      "language": "sv",
+      "version": "0.2.0",
+      "contract": "0.2",
+      "interaction": "tool_episode",
+      "description": "Djup 7-verktygsmiljö för hotellreceptionist: matcha ankomster, rumsstatus och gästmejl (allergi, husdjur, sen ankomst) samt hantera VIP-uppgradering och ombokning (4224-02).",
       "data_license": "Apache-2.0",
       "data_source": "synthetic procedural generator grounded in naiss-se/swedish-personas-v3",
       "qualification": {
@@ -2475,6 +2559,34 @@
       "contract": "0.2",
       "interaction": "tool_episode",
       "description": "Flerstegs verktygsmiljö för svenskt lager: plocka ordrar enligt FEFO, undvik utgångna bäst-före-datum och restnotera ordrar med otillräckligt giltigt saldo.",
+      "data_license": "Apache-2.0",
+      "data_source": "synthetic procedural generator grounded in naiss-se/swedish-personas-v3",
+      "qualification": {
+        "contract": "pending",
+        "L1": "pending",
+        "L2": "pending",
+        "L3": "pending"
+      },
+      "resources": {
+        "contract": "CPU, standard library",
+        "rollouts": "any OpenAI-compatible chat model (svrl.rollout)"
+      },
+      "splits": "SHA-256-derived train/dev/eval namespaces + UUID-hash persona isolation",
+      "answer_type": null
+    },
+    {
+      "id": "lakare_recept_interaktion_njure",
+      "title": "Receptförnyelse med D-interaktioner, eGFR och kalium",
+      "area": "healthcare",
+      "capability": "execute",
+      "ssyk_code": "2219",
+      "isced_f": "0912",
+      "archetype": "tool_workflow",
+      "language": "sv",
+      "version": "0.2.0",
+      "contract": "0.2",
+      "interaction": "tool_episode",
+      "description": "Djup 7-verktygsmiljö för läkare: korsgranska receptförfrågningar mot aktiv läkemedelslista (D-interaktion), eGFR, kalium och FASS-dosreduktion (2219-04).",
       "data_license": "Apache-2.0",
       "data_source": "synthetic procedural generator grounded in naiss-se/swedish-personas-v3",
       "qualification": {
@@ -3401,6 +3513,34 @@
       "answer_type": "mapping"
     },
     {
+      "id": "skattehandlaggare_avdrag_granskning",
+      "title": "Skattegranskning av reseavdrag, kontrolluppgifter och bilagor",
+      "area": "public_sector",
+      "capability": "execute",
+      "ssyk_code": "3352",
+      "isced_f": "0421",
+      "archetype": "tool_workflow",
+      "language": "sv",
+      "version": "0.2.0",
+      "contract": "0.2",
+      "interaction": "tool_episode",
+      "description": "Djup 8-verktygsmiljö för skattehandläggare: korsgranska deklarationer mot kontrolluppgifter, förmånsbil, körjournal och tidsvinstkrav (3352-01).",
+      "data_license": "Apache-2.0",
+      "data_source": "synthetic procedural generator grounded in naiss-se/swedish-personas-v3",
+      "qualification": {
+        "contract": "pending",
+        "L1": "pending",
+        "L2": "pending",
+        "L3": "pending"
+      },
+      "resources": {
+        "contract": "CPU, standard library",
+        "rollouts": "any OpenAI-compatible chat model (svrl.rollout)"
+      },
+      "splits": "SHA-256-derived train/dev/eval namespaces + UUID-hash persona isolation",
+      "answer_type": null
+    },
+    {
       "id": "skogsbruk_virkesvolym",
       "title": "Virkesvolym och rotnetto i skogsbruk",
       "area": "logistics",
@@ -3900,6 +4040,34 @@
       },
       "splits": "SHA-256-derived train/dev/eval namespaces + UUID-hash persona isolation",
       "answer_type": "mapping"
+    },
+    {
+      "id": "telekom_natverk_felavhjalpning",
+      "title": "Telekom-NOC: larmkorrelation, telemetri och fältutryckning",
+      "area": "engineering",
+      "capability": "execute",
+      "ssyk_code": "7420",
+      "isced_f": "0732",
+      "archetype": "tool_workflow",
+      "language": "sv",
+      "version": "0.2.0",
+      "contract": "0.2",
+      "interaction": "tool_episode",
+      "description": "Djup 8-verktygsmiljö för telekomtekniker/NOC: korrelera larm mot aktiva servicefönster, optisk dBm, PSU, BGP-status och kund-SLA (7420-03).",
+      "data_license": "Apache-2.0",
+      "data_source": "synthetic procedural generator grounded in naiss-se/swedish-personas-v3",
+      "qualification": {
+        "contract": "pending",
+        "L1": "pending",
+        "L2": "pending",
+        "L3": "pending"
+      },
+      "resources": {
+        "contract": "CPU, standard library",
+        "rollouts": "any OpenAI-compatible chat model (svrl.rollout)"
+      },
+      "splits": "SHA-256-derived train/dev/eval namespaces + UUID-hash persona isolation",
+      "answer_type": null
     },
     {
       "id": "tradgard_rut_avdrag",
@@ -8203,5 +8371,5 @@
       "issue_url": "https://github.com/BirgerMoell/svenska-rl/issues/102"
     }
   ],
-  "source_sha256": "215935bacf0ce277e1a79b4aa96c078cd9ec36e028a4c51e90c16249f7abe3f9"
+  "source_sha256": "0dc01abdbf9e6857393d2e4933b63784272e1fb6caaffd43088053e7e4480068"
 }
