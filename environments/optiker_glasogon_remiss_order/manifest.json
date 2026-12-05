@@ -1,0 +1,20 @@
+{
+  "id": "optiker_glasogon_remiss_order",
+  "title": "Optiker: ögonmätning, ögonläkarremiss och glasbeställning",
+  "area": "healthcare",
+  "capability": "execute",
+  "ssyk_code": "2284",
+  "isced_f": "0916",
+  "archetype": "tool_workflow",
+  "language": "sv",
+  "version": "0.2.0",
+  "contract": "0.2",
+  "interaction": "tool_episode",
+  "description": "Djup 7-verktygsmiljö för optiker: korsgranska ögontryck (IOP), ljusblixtar, eget glaslager och sliperipriser för remiss eller beställning (2284-06).",
+  "data_license": "Apache-2.0",
+  "data_source": "synthetic procedural generator grounded in naiss-se/swedish-personas-v3",
+  "qualification": {"contract": "pending", "L1": "pending", "L2": "pending", "L3": "pending"},
+  "resources": {"contract": "CPU, standard library", "rollouts": "any OpenAI-compatible chat model (svrl.rollout)"},
+  "splits": "SHA-256-derived train/dev/eval namespaces + UUID-hash persona isolation",
+  "answer_type": null
+}

@@ -400,6 +400,34 @@
       "answer_type": "mapping"
     },
     {
+      "id": "ambulans_triage_sjukhus_styrning",
+      "title": "Prehospital sjukhusstyrning, specialistspår och förvarning",
+      "area": "healthcare",
+      "capability": "execute",
+      "ssyk_code": "2226",
+      "isced_f": "0913",
+      "archetype": "tool_workflow",
+      "language": "sv",
+      "version": "0.2.0",
+      "contract": "0.2",
+      "interaction": "tool_episode",
+      "description": "Djup 7-verktygsmiljö för ambulanssjuksköterska: styr STEMI, trauma, medicin och gröna ärenden mot sjukhusresurser, avlastningsstopp och RAKEL-meddelanden (2226-04).",
+      "data_license": "Apache-2.0",
+      "data_source": "synthetic procedural generator grounded in naiss-se/swedish-personas-v3",
+      "qualification": {
+        "contract": "pending",
+        "L1": "pending",
+        "L2": "pending",
+        "L3": "pending"
+      },
+      "resources": {
+        "contract": "CPU, standard library",
+        "rollouts": "any OpenAI-compatible chat model (svrl.rollout)"
+      },
+      "splits": "SHA-256-derived train/dev/eval namespaces + UUID-hash persona isolation",
+      "answer_type": null
+    },
+    {
       "id": "anestesi_sjukskoterska_fasta_asa",
       "title": "Preoperativ fastekontroll och ASA-bedömning",
       "area": "healthcare",
@@ -1268,6 +1296,34 @@
       "answer_type": "mapping"
     },
     {
+      "id": "crm_saljassistent_kredit_offert",
+      "title": "CRM-offertkontroll: kreditupplysning, rabattgräns och mejlbeslut",
+      "area": "sales",
+      "capability": "execute",
+      "ssyk_code": "4114",
+      "isced_f": "0415",
+      "archetype": "tool_workflow",
+      "language": "sv",
+      "version": "0.2.0",
+      "contract": "0.2",
+      "interaction": "tool_episode",
+      "description": "Djup 8-verktygsmiljö för försäljningsassistent: korsgranska CRM-affärer mot kreditpoäng, prislista och säljchefens rabattundantag i inkorgen (4114-01).",
+      "data_license": "Apache-2.0",
+      "data_source": "synthetic procedural generator grounded in naiss-se/swedish-personas-v3",
+      "qualification": {
+        "contract": "pending",
+        "L1": "pending",
+        "L2": "pending",
+        "L3": "pending"
+      },
+      "resources": {
+        "contract": "CPU, standard library",
+        "rollouts": "any OpenAI-compatible chat model (svrl.rollout)"
+      },
+      "splits": "SHA-256-derived train/dev/eval namespaces + UUID-hash persona isolation",
+      "answer_type": null
+    },
+    {
       "id": "dagligvaru_svinn_bestallning",
       "title": "Varubeställning och svinn i dagligvaruhandel",
       "area": "commerce",
@@ -1308,6 +1364,34 @@
       "contract": "0.2",
       "interaction": "tool_episode",
       "description": "Flerstegs verktygsmiljö för kommunal registrator: diarieför allmänna handlingar med rätt klasskod och sätt OSL 25/26 kap. sekretessmarkering.",
+      "data_license": "Apache-2.0",
+      "data_source": "synthetic procedural generator grounded in naiss-se/swedish-personas-v3",
+      "qualification": {
+        "contract": "pending",
+        "L1": "pending",
+        "L2": "pending",
+        "L3": "pending"
+      },
+      "resources": {
+        "contract": "CPU, standard library",
+        "rollouts": "any OpenAI-compatible chat model (svrl.rollout)"
+      },
+      "splits": "SHA-256-derived train/dev/eval namespaces + UUID-hash persona isolation",
+      "answer_type": null
+    },
+    {
+      "id": "dietist_kostordination_allergi",
+      "title": "Klinisk nutrition: sjukhuskost, energibehov och dysfagi",
+      "area": "healthcare",
+      "capability": "execute",
+      "ssyk_code": "2282",
+      "isced_f": "0916",
+      "archetype": "tool_workflow",
+      "language": "sv",
+      "version": "0.2.0",
+      "contract": "0.2",
+      "interaction": "tool_episode",
+      "description": "Djup 7-verktygsmiljö för dietist: ordinera konsistensanpassad/njur/E-kost, beräkna exakt kcal-mål, ordinera näringsdryck och konsultera logoped vid dysfagi (2282-04).",
       "data_license": "Apache-2.0",
       "data_source": "synthetic procedural generator grounded in naiss-se/swedish-personas-v3",
       "qualification": {
@@ -1657,6 +1741,34 @@
       "answer_type": "mapping"
     },
     {
+      "id": "enhetschef_socialt_bemanning_lex_sarah",
+      "title": "Enhetschef LSS/HVB: Lex Sarah, IVO och vikariebemanning",
+      "area": "public_sector",
+      "capability": "execute",
+      "ssyk_code": "1522",
+      "isced_f": "0921",
+      "archetype": "tool_workflow",
+      "language": "sv",
+      "version": "0.2.0",
+      "contract": "0.2",
+      "interaction": "tool_episode",
+      "description": "Djup 8-verktygsmiljö för enhetschef inom socialt arbete: handlägg Lex Sarah-utredning/IVO-anmälan och bemanna pass med behörig vikarie (delegation + 11 h dygnsvila) (1522-01).",
+      "data_license": "Apache-2.0",
+      "data_source": "synthetic procedural generator grounded in naiss-se/swedish-personas-v3",
+      "qualification": {
+        "contract": "pending",
+        "L1": "pending",
+        "L2": "pending",
+        "L3": "pending"
+      },
+      "resources": {
+        "contract": "CPU, standard library",
+        "rollouts": "any OpenAI-compatible chat model (svrl.rollout)"
+      },
+      "splits": "SHA-256-derived train/dev/eval namespaces + UUID-hash persona isolation",
+      "answer_type": null
+    },
+    {
       "id": "fastighet_energi_matarbyte",
       "title": "Energiförbrukning vid mätarbyte och energiklass",
       "area": "facilities",
@@ -1739,6 +1851,34 @@
       },
       "splits": "SHA-256-derived train/dev/eval namespaces + UUID-hash persona isolation",
       "answer_type": "mapping"
+    },
+    {
+      "id": "foretagsskoterska_arbetsmiljo_halsokontroll",
+      "title": "Företagshälsovård: AFS-kontroller och tjänstbarhetsintyg",
+      "area": "healthcare",
+      "capability": "execute",
+      "ssyk_code": "2234",
+      "isced_f": "0913",
+      "archetype": "tool_workflow",
+      "language": "sv",
+      "version": "0.2.0",
+      "contract": "0.2",
+      "interaction": "tool_episode",
+      "description": "Djup 7-verktygsmiljö för företagssköterska: korsgranska exponering (bly, buller, isocyanater, mastarbete) mot provsvar och AFS-gränsvärden för tjänstbarhetsintyg (2234-06).",
+      "data_license": "Apache-2.0",
+      "data_source": "synthetic procedural generator grounded in naiss-se/swedish-personas-v3",
+      "qualification": {
+        "contract": "pending",
+        "L1": "pending",
+        "L2": "pending",
+        "L3": "pending"
+      },
+      "resources": {
+        "contract": "CPU, standard library",
+        "rollouts": "any OpenAI-compatible chat model (svrl.rollout)"
+      },
+      "splits": "SHA-256-derived train/dev/eval namespaces + UUID-hash persona isolation",
+      "answer_type": null
     },
     {
       "id": "forsakring_skadereglering",
@@ -1851,6 +1991,34 @@
       },
       "splits": "SHA-256-derived train/dev/eval namespaces + UUID-hash persona isolation",
       "answer_type": "mapping"
+    },
+    {
+      "id": "forvaltningsjurist_offentlighet_sekretess",
+      "title": "Offentlighet och sekretessprövning (TF/OSL)",
+      "area": "legal",
+      "capability": "execute",
+      "ssyk_code": "2615",
+      "isced_f": "0421",
+      "archetype": "tool_workflow",
+      "language": "sv",
+      "version": "0.2.0",
+      "contract": "0.2",
+      "interaction": "tool_episode",
+      "description": "Djup 7-verktygsmiljö för förvaltningsjurist: pröva allmän handling (2 kap. TF), slå upp rätt OSL-paragraf och besluta om utlämnande, maskering eller avslag (2615-02).",
+      "data_license": "Apache-2.0",
+      "data_source": "synthetic procedural generator grounded in naiss-se/swedish-personas-v3",
+      "qualification": {
+        "contract": "pending",
+        "L1": "pending",
+        "L2": "pending",
+        "L3": "pending"
+      },
+      "resources": {
+        "contract": "CPU, standard library",
+        "rollouts": "any OpenAI-compatible chat model (svrl.rollout)"
+      },
+      "splits": "SHA-256-derived train/dev/eval namespaces + UUID-hash persona isolation",
+      "answer_type": null
     },
     {
       "id": "fritidsledare_anmalan_ko",
@@ -2251,6 +2419,34 @@
       "contract": "0.2",
       "interaction": "tool_episode",
       "description": "Flerstegs verktygsmiljö för IT-säkerhet: inaktivera avslutade anställdas konton och återkalla överskjutande behörigheter mot rollpolicy.",
+      "data_license": "Apache-2.0",
+      "data_source": "synthetic procedural generator grounded in naiss-se/swedish-personas-v3",
+      "qualification": {
+        "contract": "pending",
+        "L1": "pending",
+        "L2": "pending",
+        "L3": "pending"
+      },
+      "resources": {
+        "contract": "CPU, standard library",
+        "rollouts": "any OpenAI-compatible chat model (svrl.rollout)"
+      },
+      "splits": "SHA-256-derived train/dev/eval namespaces + UUID-hash persona isolation",
+      "answer_type": null
+    },
+    {
+      "id": "it_chef_driftstorning_sla_eskalering",
+      "title": "IT-driftstörningar: jourtilldelning, statussida och IMY-anmälan",
+      "area": "software",
+      "capability": "execute",
+      "ssyk_code": "1312",
+      "isced_f": "0719",
+      "archetype": "tool_workflow",
+      "language": "sv",
+      "version": "0.2.0",
+      "contract": "0.2",
+      "interaction": "tool_episode",
+      "description": "Djup 8-verktygsmiljö för IT-chef: korsgranska driftstörningar mot användarpåverkan, GDPR-läckage (IMY), statussida och ledig jourkompetens (1312-06).",
       "data_license": "Apache-2.0",
       "data_source": "synthetic procedural generator grounded in naiss-se/swedish-personas-v3",
       "qualification": {
@@ -2827,6 +3023,34 @@
       "answer_type": "mapping"
     },
     {
+      "id": "medicinteknik_service_besiktning",
+      "title": "Medicinteknisk säkerhetskontroll, kalibrering och återkallelser",
+      "area": "healthcare",
+      "capability": "execute",
+      "ssyk_code": "3211",
+      "isced_f": "0914",
+      "archetype": "tool_workflow",
+      "language": "sv",
+      "version": "0.2.0",
+      "contract": "0.2",
+      "interaction": "tool_episode",
+      "description": "Djup 8-verktygsmiljö för medicinteknisk ingenjör: korsgranska läckström, kalibreringsintervall, tillverkaråterkallelser och utbytespool samt rapportera till Läkemedelsverket (3211-05).",
+      "data_license": "Apache-2.0",
+      "data_source": "synthetic procedural generator grounded in naiss-se/swedish-personas-v3",
+      "qualification": {
+        "contract": "pending",
+        "L1": "pending",
+        "L2": "pending",
+        "L3": "pending"
+      },
+      "resources": {
+        "contract": "CPU, standard library",
+        "rollouts": "any OpenAI-compatible chat model (svrl.rollout)"
+      },
+      "splits": "SHA-256-derived train/dev/eval namespaces + UUID-hash persona isolation",
+      "answer_type": null
+    },
+    {
       "id": "meeting_reschedule",
       "title": "Flytta ett möte och meddela deltagarna",
       "area": "administration",
@@ -3042,6 +3266,34 @@
       },
       "splits": "SHA-256-derived train/dev/eval namespaces + UUID-hash persona isolation",
       "answer_type": "mapping"
+    },
+    {
+      "id": "optiker_glasogon_remiss_order",
+      "title": "Optiker: ögonmätning, ögonläkarremiss och glasbeställning",
+      "area": "healthcare",
+      "capability": "execute",
+      "ssyk_code": "2284",
+      "isced_f": "0916",
+      "archetype": "tool_workflow",
+      "language": "sv",
+      "version": "0.2.0",
+      "contract": "0.2",
+      "interaction": "tool_episode",
+      "description": "Djup 7-verktygsmiljö för optiker: korsgranska ögontryck (IOP), ljusblixtar, eget glaslager och sliperipriser för remiss eller beställning (2284-06).",
+      "data_license": "Apache-2.0",
+      "data_source": "synthetic procedural generator grounded in naiss-se/swedish-personas-v3",
+      "qualification": {
+        "contract": "pending",
+        "L1": "pending",
+        "L2": "pending",
+        "L3": "pending"
+      },
+      "resources": {
+        "contract": "CPU, standard library",
+        "rollouts": "any OpenAI-compatible chat model (svrl.rollout)"
+      },
+      "splits": "SHA-256-derived train/dev/eval namespaces + UUID-hash persona isolation",
+      "answer_type": null
     },
     {
       "id": "ordersamordnare_leveransdatum",
@@ -3427,6 +3679,34 @@
       },
       "splits": "SHA-256-derived train/dev/eval namespaces + UUID-hash persona isolation",
       "answer_type": "mapping"
+    },
+    {
+      "id": "restaurangchef_haccp_leverans_meny",
+      "title": "HACCP-mottagningskontroll, reklamation och kvällsmeny",
+      "area": "hospitality",
+      "capability": "execute",
+      "ssyk_code": "1722",
+      "isced_f": "0416",
+      "archetype": "tool_workflow",
+      "language": "sv",
+      "version": "0.2.0",
+      "contract": "0.2",
+      "interaction": "tool_episode",
+      "description": "Djup 8-verktygsmiljö för kökschef: kontrollera kyl/frys-temperatur och datum (HACCP), reklamera avvikelser, beställ expressersättning eller stryk rätter från kvällsmenyn (1722-01).",
+      "data_license": "Apache-2.0",
+      "data_source": "synthetic procedural generator grounded in naiss-se/swedish-personas-v3",
+      "qualification": {
+        "contract": "pending",
+        "L1": "pending",
+        "L2": "pending",
+        "L3": "pending"
+      },
+      "resources": {
+        "contract": "CPU, standard library",
+        "rollouts": "any OpenAI-compatible chat model (svrl.rollout)"
+      },
+      "splits": "SHA-256-derived train/dev/eval namespaces + UUID-hash persona isolation",
+      "answer_type": null
     },
     {
       "id": "rontgen_remiss_kontrast_bokning",
@@ -8371,5 +8651,5 @@
       "issue_url": "https://github.com/BirgerMoell/svenska-rl/issues/102"
     }
   ],
-  "source_sha256": "0dc01abdbf9e6857393d2e4933b63784272e1fb6caaffd43088053e7e4480068"
+  "source_sha256": "a2d2bf16f4b49588f7479066b066db26542783dd38a753f356e568242b1c9a2f"
 }
