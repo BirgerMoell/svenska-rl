@@ -2049,6 +2049,90 @@
       "answer_type": null
     },
     {
+      "id": "fastighetsforvaltning_hyresavi_storning_arende",
+      "title": "Allmännyttan: hyresförvaltning, störningar och akut jour (JB)",
+      "area": "office_admin",
+      "capability": "execute",
+      "ssyk_code": "3334",
+      "isced_f": "0413",
+      "archetype": "tool_workflow",
+      "language": "sv",
+      "version": "0.2.0",
+      "contract": "0.2",
+      "interaction": "tool_episode",
+      "description": "Kontorsmiljö för kommunalt bostadsbolag (allmännyttan): handlägg akuta vattenläckor, störningar med socialnämndsunderrättelse (12 kap. 25 § JB) och förfallna hyror.",
+      "data_license": "Apache-2.0",
+      "data_source": "synthetic procedural generator grounded in naiss-se/swedish-personas-v3",
+      "qualification": {
+        "contract": "pending",
+        "L1": "pending",
+        "L2": "pending",
+        "L3": "pending"
+      },
+      "resources": {
+        "contract": "CPU, standard library",
+        "rollouts": "any OpenAI-compatible chat model (svrl.rollout)"
+      },
+      "splits": "SHA-256-derived train/dev/eval namespaces + UUID-hash persona isolation",
+      "answer_type": null
+    },
+    {
+      "id": "finansinspektionen_penningtvatt_aml_tillsyn",
+      "title": "Finansinspektionen: penningtvättstillsyn (PTL) och sanktionsavgift",
+      "area": "public_sector",
+      "capability": "execute",
+      "ssyk_code": "2413",
+      "isced_f": "0412",
+      "archetype": "tool_workflow",
+      "language": "sv",
+      "version": "0.2.0",
+      "contract": "0.2",
+      "interaction": "tool_episode",
+      "description": "Myndighetsmiljö för Finansinspektionen (FI): granska institutens KYC/PEP-kontroller, riskbedömning och STR-rapportering till Finanspolisen och fastställ anmärkning eller omsättningsbaserad sanktionsavgift.",
+      "data_license": "Apache-2.0",
+      "data_source": "synthetic procedural generator grounded in naiss-se/swedish-personas-v3",
+      "qualification": {
+        "contract": "pending",
+        "L1": "pending",
+        "L2": "pending",
+        "L3": "pending"
+      },
+      "resources": {
+        "contract": "CPU, standard library",
+        "rollouts": "any OpenAI-compatible chat model (svrl.rollout)"
+      },
+      "splits": "SHA-256-derived train/dev/eval namespaces + UUID-hash persona isolation",
+      "answer_type": null
+    },
+    {
+      "id": "folkhalsomyndigheten_smittskydd_utbrott_tillsyn",
+      "title": "Folkhälsomyndigheten: SmiNet-utbrottstriage och WHO IHR",
+      "area": "public_sector",
+      "capability": "execute",
+      "ssyk_code": "2211",
+      "isced_f": "0912",
+      "archetype": "tool_workflow",
+      "language": "sv",
+      "version": "0.2.0",
+      "contract": "0.2",
+      "interaction": "tool_episode",
+      "description": "Myndighetsmiljö för Folkhälsomyndigheten: triagera SmiNet-kluster mot smittskyddslagens klassning, WGS-koppling, regional spridning och WHO IHR-larm.",
+      "data_license": "Apache-2.0",
+      "data_source": "synthetic procedural generator grounded in naiss-se/swedish-personas-v3",
+      "qualification": {
+        "contract": "pending",
+        "L1": "pending",
+        "L2": "pending",
+        "L3": "pending"
+      },
+      "resources": {
+        "contract": "CPU, standard library",
+        "rollouts": "any OpenAI-compatible chat model (svrl.rollout)"
+      },
+      "splits": "SHA-256-derived train/dev/eval namespaces + UUID-hash persona isolation",
+      "answer_type": null
+    },
+    {
       "id": "foretagssalj_offert_marginal",
       "title": "B2B-offert, volymrabatt och bruttomarginal",
       "area": "sales",
@@ -2827,6 +2911,34 @@
       "answer_type": null
     },
     {
+      "id": "it_servicedesk_behorighet_offboarding",
+      "title": "IT-avdelning (IAM): behörighet, MFA och offboarding",
+      "area": "office_admin",
+      "capability": "execute",
+      "ssyk_code": "3512",
+      "isced_f": "0612",
+      "archetype": "tool_workflow",
+      "language": "sv",
+      "version": "0.2.0",
+      "contract": "0.2",
+      "interaction": "tool_episode",
+      "description": "Kontorsmiljö för IT/IAM-handläggare: stäm av behörighetsärenden mot HR-status (offboarding), hårdvaru-MFA för admin och chefsattest.",
+      "data_license": "Apache-2.0",
+      "data_source": "synthetic procedural generator grounded in naiss-se/swedish-personas-v3",
+      "qualification": {
+        "contract": "pending",
+        "L1": "pending",
+        "L2": "pending",
+        "L3": "pending"
+      },
+      "resources": {
+        "contract": "CPU, standard library",
+        "rollouts": "any OpenAI-compatible chat model (svrl.rollout)"
+      },
+      "splits": "SHA-256-derived train/dev/eval namespaces + UUID-hash persona isolation",
+      "answer_type": null
+    },
+    {
       "id": "iva_sjukskoterska_infusion_ml_h",
       "title": "Infusionshastighet och maxdos på IVA",
       "area": "healthcare",
@@ -2939,6 +3051,34 @@
       "answer_type": "mapping"
     },
     {
+      "id": "juridik_gdpr_registerutdrag_radering",
+      "title": "Dataskyddsombud (DPO): GDPR registerutdrag och radering (BFL)",
+      "area": "office_admin",
+      "capability": "execute",
+      "ssyk_code": "2615",
+      "isced_f": "0421",
+      "archetype": "tool_workflow",
+      "language": "sv",
+      "version": "0.2.0",
+      "contract": "0.2",
+      "interaction": "tool_episode",
+      "description": "Kontorsmiljö för dataskyddshandläggare (DPO): pröva GDPR art. 15/17-begäranden mot BankID-identitetskontroll och 7-års lagringsplikt enligt Bokföringslagen (BFL).",
+      "data_license": "Apache-2.0",
+      "data_source": "synthetic procedural generator grounded in naiss-se/swedish-personas-v3",
+      "qualification": {
+        "contract": "pending",
+        "L1": "pending",
+        "L2": "pending",
+        "L3": "pending"
+      },
+      "resources": {
+        "contract": "CPU, standard library",
+        "rollouts": "any OpenAI-compatible chat model (svrl.rollout)"
+      },
+      "splits": "SHA-256-derived train/dev/eval namespaces + UUID-hash persona isolation",
+      "answer_type": null
+    },
+    {
       "id": "kassa_biljett_kultur",
       "title": "Biljettkassa med grupprabatt och 6 % kulturmoms",
       "area": "commerce",
@@ -2965,6 +3105,34 @@
       },
       "splits": "SHA-256-derived train/dev/eval namespaces + UUID-hash persona isolation",
       "answer_type": "mapping"
+    },
+    {
+      "id": "kemikalieinspektionen_reach_svhc_tillsyn",
+      "title": "Kemikalieinspektionen: REACH/RoHS och SVHC-tillsyn",
+      "area": "public_sector",
+      "capability": "execute",
+      "ssyk_code": "2113",
+      "isced_f": "0531",
+      "archetype": "tool_workflow",
+      "language": "sv",
+      "version": "0.2.0",
+      "contract": "0.2",
+      "interaction": "tool_episode",
+      "description": "Myndighetsmiljö för Kemikalieinspektionen (KemI): pröva kemikalieprover mot begränsade ämnen, SVHC > 0,1 %, SCIP-anmälan och svensk CLP-märkning.",
+      "data_license": "Apache-2.0",
+      "data_source": "synthetic procedural generator grounded in naiss-se/swedish-personas-v3",
+      "qualification": {
+        "contract": "pending",
+        "L1": "pending",
+        "L2": "pending",
+        "L3": "pending"
+      },
+      "resources": {
+        "contract": "CPU, standard library",
+        "rollouts": "any OpenAI-compatible chat model (svrl.rollout)"
+      },
+      "splits": "SHA-256-derived train/dev/eval namespaces + UUID-hash persona isolation",
+      "answer_type": null
     },
     {
       "id": "klarsprak_redigering",
@@ -3065,6 +3233,34 @@
       "description": "Flerstegs verktygsmiljö för kommunekonom på verklig Kolada v3-statistik (N15428 & N00708): utse bästa skolkommun och flagga kommuner som missar målvärden (Källa: Kolada).",
       "data_license": "Apache-2.0",
       "data_source": "Official Swedish open data (Källa: Kolada) + naiss-se/swedish-personas-v3",
+      "qualification": {
+        "contract": "pending",
+        "L1": "pending",
+        "L2": "pending",
+        "L3": "pending"
+      },
+      "resources": {
+        "contract": "CPU, standard library",
+        "rollouts": "any OpenAI-compatible chat model (svrl.rollout)"
+      },
+      "splits": "SHA-256-derived train/dev/eval namespaces + UUID-hash persona isolation",
+      "answer_type": null
+    },
+    {
+      "id": "konkurrensverket_foretagskoncentration_kartell",
+      "title": "Konkurrensverket: företagskoncentration och Fas 2-prövning (KL)",
+      "area": "public_sector",
+      "capability": "execute",
+      "ssyk_code": "2615",
+      "isced_f": "0421",
+      "archetype": "tool_workflow",
+      "language": "sv",
+      "version": "0.2.0",
+      "contract": "0.2",
+      "interaction": "tool_episode",
+      "description": "Myndighetsmiljö för Konkurrensverket (KKV): pröva företagsförvärv mot omsättningströsklarna i 4 kap. 6 § KL (1 000 / 200 MSEK), marknadsandelar och HHI-ökning.",
+      "data_license": "Apache-2.0",
+      "data_source": "synthetic procedural generator grounded in naiss-se/swedish-personas-v3",
       "qualification": {
         "contract": "pending",
         "L1": "pending",
@@ -3555,6 +3751,34 @@
       "answer_type": "mapping"
     },
     {
+      "id": "livsmedelsverket_rasff_aterkallelse_larm",
+      "title": "Livsmedelsverket: RASFF-larm och livsmedelsåterkallelse",
+      "area": "public_sector",
+      "capability": "execute",
+      "ssyk_code": "2131",
+      "isced_f": "0511",
+      "archetype": "tool_workflow",
+      "language": "sv",
+      "version": "0.2.0",
+      "contract": "0.2",
+      "interaction": "tool_episode",
+      "description": "Myndighetsmiljö för Livsmedelsverket: bedöm labbfynd (Listeria, Salmonella, allergener) och distribution för beslut om intern spärr, offentlig återkallelse eller RASFF EU-larm.",
+      "data_license": "Apache-2.0",
+      "data_source": "synthetic procedural generator grounded in naiss-se/swedish-personas-v3",
+      "qualification": {
+        "contract": "pending",
+        "L1": "pending",
+        "L2": "pending",
+        "L3": "pending"
+      },
+      "resources": {
+        "contract": "CPU, standard library",
+        "rollouts": "any OpenAI-compatible chat model (svrl.rollout)"
+      },
+      "splits": "SHA-256-derived train/dev/eval namespaces + UUID-hash persona isolation",
+      "answer_type": null
+    },
+    {
       "id": "loneadmin_sjuklon_karens",
       "title": "Sjuklön och karensavdrag (Sjuklönelagen)",
       "area": "hr",
@@ -3882,6 +4106,34 @@
       },
       "splits": "SHA-256-derived train/dev/eval namespaces + UUID-hash persona isolation",
       "answer_type": "mapping"
+    },
+    {
+      "id": "msb_nis2_cybersakerhet_incident",
+      "title": "MSB / CERT-SE: NIS2-incidenttriage och 24h tidig varning",
+      "area": "public_sector",
+      "capability": "execute",
+      "ssyk_code": "2512",
+      "isced_f": "0612",
+      "archetype": "tool_workflow",
+      "language": "sv",
+      "version": "0.2.0",
+      "contract": "0.2",
+      "interaction": "tool_episode",
+      "description": "Myndighetsmiljö för MSB / CERT-SE: triagera cybersäkerhetsincidenter enligt NIS2 mot verksamhetsklassning, betydande påverkan och 24-timmarsfristen.",
+      "data_license": "Apache-2.0",
+      "data_source": "synthetic procedural generator grounded in naiss-se/swedish-personas-v3",
+      "qualification": {
+        "contract": "pending",
+        "L1": "pending",
+        "L2": "pending",
+        "L3": "pending"
+      },
+      "resources": {
+        "contract": "CPU, standard library",
+        "rollouts": "any OpenAI-compatible chat model (svrl.rollout)"
+      },
+      "splits": "SHA-256-derived train/dev/eval namespaces + UUID-hash persona isolation",
+      "answer_type": null
     },
     {
       "id": "murare_tegel_bruk_behov",
@@ -4381,6 +4633,34 @@
       "answer_type": null
     },
     {
+      "id": "prv_varumarke_patent_granskning",
+      "title": "PRV: varumärkesgranskning (VML) och registerhinder",
+      "area": "public_sector",
+      "capability": "execute",
+      "ssyk_code": "2619",
+      "isced_f": "0421",
+      "archetype": "tool_workflow",
+      "language": "sv",
+      "version": "0.2.0",
+      "contract": "0.2",
+      "interaction": "tool_episode",
+      "description": "Myndighetsmiljö för Patent- och registreringsverket (PRV): granska varumärkesansökningar mot särskiljningsförmåga, inarbetning, äldre EUIPO/PRV-hinder och samtycke.",
+      "data_license": "Apache-2.0",
+      "data_source": "synthetic procedural generator grounded in naiss-se/swedish-personas-v3",
+      "qualification": {
+        "contract": "pending",
+        "L1": "pending",
+        "L2": "pending",
+        "L3": "pending"
+      },
+      "resources": {
+        "contract": "CPU, standard library",
+        "rollouts": "any OpenAI-compatible chat model (svrl.rollout)"
+      },
+      "splits": "SHA-256-derived train/dev/eval namespaces + UUID-hash persona isolation",
+      "answer_type": null
+    },
+    {
       "id": "psykolog_madrs_bedomning",
       "title": "MADRS-S poängberäkning och suicidriskflagga",
       "area": "administration",
@@ -4589,6 +4869,34 @@
       "contract": "0.2",
       "interaction": "tool_episode",
       "description": "Djup 8-verktygsmiljö för kökschef: kontrollera kyl/frys-temperatur och datum (HACCP), reklamera avvikelser, beställ expressersättning eller stryk rätter från kvällsmenyn (1722-01).",
+      "data_license": "Apache-2.0",
+      "data_source": "synthetic procedural generator grounded in naiss-se/swedish-personas-v3",
+      "qualification": {
+        "contract": "pending",
+        "L1": "pending",
+        "L2": "pending",
+        "L3": "pending"
+      },
+      "resources": {
+        "contract": "CPU, standard library",
+        "rollouts": "any OpenAI-compatible chat model (svrl.rollout)"
+      },
+      "splits": "SHA-256-derived train/dev/eval namespaces + UUID-hash persona isolation",
+      "answer_type": null
+    },
+    {
+      "id": "riksarkivet_offentlighet_gallring_utlamnande",
+      "title": "Riksarkivet: utlämnande av allmän handling (TF/OSL)",
+      "area": "public_sector",
+      "capability": "execute",
+      "ssyk_code": "2621",
+      "isced_f": "0322",
+      "archetype": "tool_workflow",
+      "language": "sv",
+      "version": "0.2.0",
+      "contract": "0.2",
+      "interaction": "tool_episode",
+      "description": "Myndighetsmiljö för Riksarkivet: pröva begäranden om allmän handling enligt 2 kap. TF och OSL med skyndsamt utlämnande, delvis maskning eller avslag med överklagandehänvisning.",
       "data_license": "Apache-2.0",
       "data_source": "synthetic procedural generator grounded in naiss-se/swedish-personas-v3",
       "qualification": {
@@ -5342,6 +5650,34 @@
       "contract": "0.2",
       "interaction": "tool_episode",
       "description": "Djup 8-verktygsmiljö för telekomtekniker/NOC: korrelera larm mot aktiva servicefönster, optisk dBm, PSU, BGP-status och kund-SLA (7420-03).",
+      "data_license": "Apache-2.0",
+      "data_source": "synthetic procedural generator grounded in naiss-se/swedish-personas-v3",
+      "qualification": {
+        "contract": "pending",
+        "L1": "pending",
+        "L2": "pending",
+        "L3": "pending"
+      },
+      "resources": {
+        "contract": "CPU, standard library",
+        "rollouts": "any OpenAI-compatible chat model (svrl.rollout)"
+      },
+      "splits": "SHA-256-derived train/dev/eval namespaces + UUID-hash persona isolation",
+      "answer_type": null
+    },
+    {
+      "id": "tillvaxtverket_foretagsstod_utbetalning",
+      "title": "Tillväxtverket: företagsstöd (ERUF) och de minimis-kontroll",
+      "area": "public_sector",
+      "capability": "execute",
+      "ssyk_code": "2422",
+      "isced_f": "0413",
+      "archetype": "tool_workflow",
+      "language": "sv",
+      "version": "0.2.0",
+      "contract": "0.2",
+      "interaction": "tool_episode",
+      "description": "Myndighetsmiljö för Tillväxtverket: granska stödberättigande kostnader, betalningsbevis och 3-års de minimis-tak (3 300 000 kr) för företagsstöd.",
       "data_license": "Apache-2.0",
       "data_source": "synthetic procedural generator grounded in naiss-se/swedish-personas-v3",
       "qualification": {
@@ -9743,5 +10079,5 @@
       "issue_url": "https://github.com/BirgerMoell/svenska-rl/issues/102"
     }
   ],
-  "source_sha256": "955ada0136bb5ccc155ec195511dd9d5d20637c70004b5a04728213608894e63"
+  "source_sha256": "c61b6c67b4d0590dadc4e261c76500038c6049e7d5290ac2aa4ec37447812d79"
 }
