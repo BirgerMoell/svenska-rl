@@ -1,0 +1,20 @@
+{
+  "id": "jordbruksverket_eu_stod_kontroll_avdrag",
+  "title": "Jordbruksverket: EU-gårdsstöd och satellitkontroll",
+  "area": "public_sector",
+  "capability": "execute",
+  "ssyk_code": "2132",
+  "isced_f": "0811",
+  "archetype": "tool_workflow",
+  "language": "sv",
+  "version": "0.2.0",
+  "contract": "0.2",
+  "interaction": "tool_episode",
+  "description": "Myndighetsmiljö för Jordbruksverket: stäm av SAM-ansökningar mot satellitkontrollerad areal, beräkna sanktionsavdrag vid överdeklaration, grundvillkorsavdrag och 25 § FL-kommunicering.",
+  "data_license": "Apache-2.0",
+  "data_source": "synthetic procedural generator grounded in naiss-se/swedish-personas-v3",
+  "qualification": {"contract": "pending", "L1": "pending", "L2": "pending", "L3": "pending"},
+  "resources": {"contract": "CPU, standard library", "rollouts": "any OpenAI-compatible chat model (svrl.rollout)"},
+  "splits": "SHA-256-derived train/dev/eval namespaces + UUID-hash persona isolation",
+  "answer_type": null
+}
