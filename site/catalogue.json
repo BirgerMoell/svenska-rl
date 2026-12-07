@@ -2497,6 +2497,34 @@
       "answer_type": "mapping"
     },
     {
+      "id": "imy_gdpr_incident_tillsyn",
+      "title": "IMY: tillsyn av personuppgiftsincidenter (art. 33–34 GDPR)",
+      "area": "legal",
+      "capability": "execute",
+      "ssyk_code": "2615",
+      "isced_f": "0421",
+      "archetype": "tool_workflow",
+      "language": "sv",
+      "version": "0.2.0",
+      "contract": "0.2",
+      "interaction": "tool_episode",
+      "description": "Myndighetsmiljö för IMY: triagera personuppgiftsincidenter mot 72-timmarsregeln, stark kryptering, känsliga personuppgifter (art. 9) och informationsplikt enligt art. 34 GDPR.",
+      "data_license": "Apache-2.0",
+      "data_source": "synthetic procedural generator grounded in naiss-se/swedish-personas-v3",
+      "qualification": {
+        "contract": "pending",
+        "L1": "pending",
+        "L2": "pending",
+        "L3": "pending"
+      },
+      "resources": {
+        "contract": "CPU, standard library",
+        "rollouts": "any OpenAI-compatible chat model (svrl.rollout)"
+      },
+      "splits": "SHA-256-derived train/dev/eval namespaces + UUID-hash persona isolation",
+      "answer_type": null
+    },
+    {
       "id": "inkopschef_avtal_budget_order",
       "title": "Inköpsattest: ramavtal, F-skatt, budget och mejlbeslut",
       "area": "purchasing",
@@ -2685,6 +2713,34 @@
       },
       "splits": "SHA-256-derived train/dev/eval namespaces + UUID-hash persona isolation",
       "answer_type": "mapping"
+    },
+    {
+      "id": "ivo_vardklagomal_lex_maria",
+      "title": "IVO: vårdklagomål och Lex Maria-tillsyn (PSL)",
+      "area": "healthcare",
+      "capability": "execute",
+      "ssyk_code": "2221",
+      "isced_f": "0913",
+      "archetype": "tool_workflow",
+      "language": "sv",
+      "version": "0.2.0",
+      "contract": "0.2",
+      "interaction": "tool_episode",
+      "description": "Myndighetsmiljö för IVO: pröva vårdklagomål (första linjen vs IVO-utredning) och granska vårdgivares Lex Maria-utredningar enligt patientsäkerhetslagen.",
+      "data_license": "Apache-2.0",
+      "data_source": "synthetic procedural generator grounded in naiss-se/swedish-personas-v3",
+      "qualification": {
+        "contract": "pending",
+        "L1": "pending",
+        "L2": "pending",
+        "L3": "pending"
+      },
+      "resources": {
+        "contract": "CPU, standard library",
+        "rollouts": "any OpenAI-compatible chat model (svrl.rollout)"
+      },
+      "splits": "SHA-256-derived train/dev/eval namespaces + UUID-hash persona isolation",
+      "answer_type": null
     },
     {
       "id": "journalist_pressetik_faktakoll",
@@ -3135,6 +3191,34 @@
       "answer_type": "mapping"
     },
     {
+      "id": "lakemedelsverket_biverkning_indragning",
+      "title": "Läkemedelsverket: batchindragning och farmakovigilans",
+      "area": "healthcare",
+      "capability": "execute",
+      "ssyk_code": "2262",
+      "isced_f": "0916",
+      "archetype": "tool_workflow",
+      "language": "sv",
+      "version": "0.2.0",
+      "contract": "0.2",
+      "interaction": "tool_episode",
+      "description": "Myndighetsmiljö för Läkemedelsverket: bedöm läkemedelssatser mot sterilitet, halt (95–105 %) och EMA-signaler för Klass 1/Klass 2-indragning eller uppdaterad bipacksedel.",
+      "data_license": "Apache-2.0",
+      "data_source": "synthetic procedural generator grounded in naiss-se/swedish-personas-v3",
+      "qualification": {
+        "contract": "pending",
+        "L1": "pending",
+        "L2": "pending",
+        "L3": "pending"
+      },
+      "resources": {
+        "contract": "CPU, standard library",
+        "rollouts": "any OpenAI-compatible chat model (svrl.rollout)"
+      },
+      "splits": "SHA-256-derived train/dev/eval namespaces + UUID-hash persona isolation",
+      "answer_type": null
+    },
+    {
       "id": "lansstyrelsen_strandskydd_dispens",
       "title": "Länsstyrelsen: överprövning av strandskyddsdispens (7 kap. MB)",
       "area": "public_sector",
@@ -3189,6 +3273,34 @@
       },
       "splits": "SHA-256-derived train/dev/eval namespaces + UUID-hash persona isolation",
       "answer_type": "mapping"
+    },
+    {
+      "id": "lantmateriet_fastighetsbildning_avstyckning",
+      "title": "Lantmäteriet: avstyckning, detaljplan och officialservitut (FBL)",
+      "area": "construction",
+      "capability": "execute",
+      "ssyk_code": "2165",
+      "isced_f": "0731",
+      "archetype": "tool_workflow",
+      "language": "sv",
+      "version": "0.2.0",
+      "contract": "0.2",
+      "interaction": "tool_episode",
+      "description": "Myndighetsmiljö för Lantmäteriet: pröva avstyckning enligt 3 kap. FBL mot detaljplan, direkt utfart/servitut och inteckningshavares medgivande.",
+      "data_license": "Apache-2.0",
+      "data_source": "synthetic procedural generator grounded in naiss-se/swedish-personas-v3",
+      "qualification": {
+        "contract": "pending",
+        "L1": "pending",
+        "L2": "pending",
+        "L3": "pending"
+      },
+      "resources": {
+        "contract": "CPU, standard library",
+        "rollouts": "any OpenAI-compatible chat model (svrl.rollout)"
+      },
+      "splits": "SHA-256-derived train/dev/eval namespaces + UUID-hash persona isolation",
+      "answer_type": null
     },
     {
       "id": "lastbil_kor_och_vilotid",
@@ -3604,6 +3716,34 @@
       "answer_type": "mapping"
     },
     {
+      "id": "naturvardsverket_utslappshandel_klimatklivet",
+      "title": "Naturvårdsverket: Klimatklivet, statsstöd och CO2e-effekt",
+      "area": "public_sector",
+      "capability": "execute",
+      "ssyk_code": "2133",
+      "isced_f": "0521",
+      "archetype": "tool_workflow",
+      "language": "sv",
+      "version": "0.2.0",
+      "contract": "0.2",
+      "interaction": "tool_episode",
+      "description": "Myndighetsmiljö för Naturvårdsverket: pröva Klimatklivet-ansökningar mot EU:s statsstödstak (50/40/30 %), incitamentseffekt och kr per minskat kg CO2e.",
+      "data_license": "Apache-2.0",
+      "data_source": "synthetic procedural generator grounded in naiss-se/swedish-personas-v3",
+      "qualification": {
+        "contract": "pending",
+        "L1": "pending",
+        "L2": "pending",
+        "L3": "pending"
+      },
+      "resources": {
+        "contract": "CPU, standard library",
+        "rollouts": "any OpenAI-compatible chat model (svrl.rollout)"
+      },
+      "splits": "SHA-256-derived train/dev/eval namespaces + UUID-hash persona isolation",
+      "answer_type": null
+    },
+    {
       "id": "nursing_news2_triage",
       "title": "NEWS2-bedömning och övervakningsnivå",
       "area": "administration",
@@ -3765,6 +3905,34 @@
       "splits": "SHA-256-derived train/dev/eval namespaces; public eval, not a secret benchmark"
     },
     {
+      "id": "pensionsmyndigheten_bostadstillagg_provning",
+      "title": "Pensionsmyndigheten: bostadstillägg och förmögenhetstillägg",
+      "area": "public_sector",
+      "capability": "execute",
+      "ssyk_code": "3353",
+      "isced_f": "0421",
+      "archetype": "tool_workflow",
+      "language": "sv",
+      "version": "0.2.0",
+      "contract": "0.2",
+      "interaction": "tool_episode",
+      "description": "Myndighetsmiljö för Pensionsmyndigheten: pröva bostadstillägg mot pensionsinkomst, 15 % förmögenhetstillägg över 100 000 kr, hyresavi och 25 § FL-kommunicering.",
+      "data_license": "Apache-2.0",
+      "data_source": "synthetic procedural generator grounded in naiss-se/swedish-personas-v3",
+      "qualification": {
+        "contract": "pending",
+        "L1": "pending",
+        "L2": "pending",
+        "L3": "pending"
+      },
+      "resources": {
+        "contract": "CPU, standard library",
+        "rollouts": "any OpenAI-compatible chat model (svrl.rollout)"
+      },
+      "splits": "SHA-256-derived train/dev/eval namespaces + UUID-hash persona isolation",
+      "answer_type": null
+    },
+    {
       "id": "personlig_assistans_tid",
       "title": "Tidrapport för personlig assistans (LSS / Försäkringskassan)",
       "area": "administration",
@@ -3847,6 +4015,34 @@
       },
       "splits": "SHA-256-derived train/dev/eval namespaces + UUID-hash persona isolation",
       "answer_type": "mapping"
+    },
+    {
+      "id": "polismyndigheten_allman_sammankomst_tillstand",
+      "title": "Polismyndigheten: allmän sammankomst och tillställning (OL)",
+      "area": "public_safety",
+      "capability": "execute",
+      "ssyk_code": "3359",
+      "isced_f": "0421",
+      "archetype": "tool_workflow",
+      "language": "sv",
+      "version": "0.2.0",
+      "contract": "0.2",
+      "interaction": "tool_episode",
+      "description": "Myndighetsmiljö för Polismyndigheten: pröva ansökningar enligt 2 kap. ordningslagen (grundlagsskyddad allmän sammankomst vs offentlig tillställning, markägaryttrande, ordningsvakter och alternativ plats).",
+      "data_license": "Apache-2.0",
+      "data_source": "synthetic procedural generator grounded in naiss-se/swedish-personas-v3",
+      "qualification": {
+        "contract": "pending",
+        "L1": "pending",
+        "L2": "pending",
+        "L3": "pending"
+      },
+      "resources": {
+        "contract": "CPU, standard library",
+        "rollouts": "any OpenAI-compatible chat model (svrl.rollout)"
+      },
+      "splits": "SHA-256-derived train/dev/eval namespaces + UUID-hash persona isolation",
+      "answer_type": null
     },
     {
       "id": "process_flaskhals_kapacitet",
@@ -4253,6 +4449,34 @@
       "contract": "0.2",
       "interaction": "tool_episode",
       "description": "Djup 8-verktygsmiljö för skattehandläggare: korsgranska deklarationer mot kontrolluppgifter, förmånsbil, körjournal och tidsvinstkrav (3352-01).",
+      "data_license": "Apache-2.0",
+      "data_source": "synthetic procedural generator grounded in naiss-se/swedish-personas-v3",
+      "qualification": {
+        "contract": "pending",
+        "L1": "pending",
+        "L2": "pending",
+        "L3": "pending"
+      },
+      "resources": {
+        "contract": "CPU, standard library",
+        "rollouts": "any OpenAI-compatible chat model (svrl.rollout)"
+      },
+      "splits": "SHA-256-derived train/dev/eval namespaces + UUID-hash persona isolation",
+      "answer_type": null
+    },
+    {
+      "id": "skatteverket_fskatt_moms_revision",
+      "title": "Skatteverket: företagsrevision, F-skatt och moms",
+      "area": "finance",
+      "capability": "execute",
+      "ssyk_code": "3352",
+      "isced_f": "0421",
+      "archetype": "tool_workflow",
+      "language": "sv",
+      "version": "0.2.0",
+      "contract": "0.2",
+      "interaction": "tool_episode",
+      "description": "Myndighetsmiljö för Skatteverket: granska företag mot skattekonto, saknade deklarationer och 25 % utgående moms samt besluta om F-skattåterkallelse eller momsefterbeskattning.",
       "data_license": "Apache-2.0",
       "data_source": "synthetic procedural generator grounded in naiss-se/swedish-personas-v3",
       "qualification": {
@@ -4910,6 +5134,34 @@
       "answer_type": "mapping"
     },
     {
+      "id": "transportstyrelsen_korkortsingripande",
+      "title": "Transportstyrelsen: körkortsingripande, spärrtid och alkolås",
+      "area": "public_sector",
+      "capability": "execute",
+      "ssyk_code": "3359",
+      "isced_f": "0421",
+      "archetype": "tool_workflow",
+      "language": "sv",
+      "version": "0.2.0",
+      "contract": "0.2",
+      "interaction": "tool_episode",
+      "description": "Myndighetsmiljö för Transportstyrelsen: pröva polisrapporter (hastighet på 30-väg/landsväg, rattfylleri, prövotid, alkolås) enligt 5 kap. körkortslagen.",
+      "data_license": "Apache-2.0",
+      "data_source": "synthetic procedural generator grounded in naiss-se/swedish-personas-v3",
+      "qualification": {
+        "contract": "pending",
+        "L1": "pending",
+        "L2": "pending",
+        "L3": "pending"
+      },
+      "resources": {
+        "contract": "CPU, standard library",
+        "rollouts": "any OpenAI-compatible chat model (svrl.rollout)"
+      },
+      "splits": "SHA-256-derived train/dev/eval namespaces + UUID-hash persona isolation",
+      "answer_type": null
+    },
+    {
       "id": "truckforare_pallvikt_hylla",
       "title": "Pallvikt och ställagesäkerhet för truckförare",
       "area": "logistics",
@@ -4950,6 +5202,34 @@
       "contract": "0.2",
       "interaction": "tool_episode",
       "description": "Djup 8-verktygsmiljö för terminalarbetsledare: korsgranska försändelser mot tullregler/embargo, handelsfakturor, exportlicenser och containerkapacitet före klarering och lastning (4321-05).",
+      "data_license": "Apache-2.0",
+      "data_source": "synthetic procedural generator grounded in naiss-se/swedish-personas-v3",
+      "qualification": {
+        "contract": "pending",
+        "L1": "pending",
+        "L2": "pending",
+        "L3": "pending"
+      },
+      "resources": {
+        "contract": "CPU, standard library",
+        "rollouts": "any OpenAI-compatible chat model (svrl.rollout)"
+      },
+      "splits": "SHA-256-derived train/dev/eval namespaces + UUID-hash persona isolation",
+      "answer_type": null
+    },
+    {
+      "id": "tullverket_import_tullvarde_kontroll",
+      "title": "Tullverket: importkontroll, CIF-tullvärde och importmoms",
+      "area": "public_sector",
+      "capability": "execute",
+      "ssyk_code": "3351",
+      "isced_f": "0421",
+      "archetype": "tool_workflow",
+      "language": "sv",
+      "version": "0.2.0",
+      "contract": "0.2",
+      "interaction": "tool_episode",
+      "description": "Myndighetsmiljö för Tullverket: granska tredjelandsimport mot TARIC, CIF-tullvärde, EUR.1-ursprungsintyg, 25 % importmoms och restriktionsvaror.",
       "data_license": "Apache-2.0",
       "data_source": "synthetic procedural generator grounded in naiss-se/swedish-personas-v3",
       "qualification": {
@@ -9155,5 +9435,5 @@
       "issue_url": "https://github.com/BirgerMoell/svenska-rl/issues/102"
     }
   ],
-  "source_sha256": "0bc3bef6d1fdc319cf7720eb54adf4d012ed5d9cee836fa81d6a6e75ba49bc9d"
+  "source_sha256": "07af494b379780cb37f0f07a8080e4d4d3b73f2f113efa9553178dc76f7e8793"
 }
