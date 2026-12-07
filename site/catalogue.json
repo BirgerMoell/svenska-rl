@@ -540,6 +540,34 @@
       "answer_type": "mapping"
     },
     {
+      "id": "arbetsformedlingen_aktivitetsrapport_sanktion",
+      "title": "Arbetsförmedlingen: aktivitetsrapport och sanktionstrappa",
+      "area": "public_sector",
+      "capability": "execute",
+      "ssyk_code": "2423",
+      "isced_f": "0413",
+      "archetype": "tool_workflow",
+      "language": "sv",
+      "version": "0.2.0",
+      "contract": "0.2",
+      "interaction": "tool_episode",
+      "description": "Myndighetsmiljö för Arbetsförmedlingen: granska aktivitetsrapporter mot handlingsplan, giltiga skäl (25 § FL) och sanktionstrappan (varning / 1 dag / 5 dagars avstängning).",
+      "data_license": "Apache-2.0",
+      "data_source": "synthetic procedural generator grounded in naiss-se/swedish-personas-v3",
+      "qualification": {
+        "contract": "pending",
+        "L1": "pending",
+        "L2": "pending",
+        "L3": "pending"
+      },
+      "resources": {
+        "contract": "CPU, standard library",
+        "rollouts": "any OpenAI-compatible chat model (svrl.rollout)"
+      },
+      "splits": "SHA-256-derived train/dev/eval namespaces + UUID-hash persona isolation",
+      "answer_type": null
+    },
+    {
       "id": "arbetsledare_skiftbyte_takt",
       "title": "Skiftplanering och bemanningsbehov i tillverkning",
       "area": "manufacturing",
@@ -960,6 +988,34 @@
       "answer_type": "mapping"
     },
     {
+      "id": "bolagsverket_nyregistrering_foretag",
+      "title": "Bolagsverket: nyregistrering av aktiebolag och näringsförbud",
+      "area": "legal",
+      "capability": "execute",
+      "ssyk_code": "3359",
+      "isced_f": "0421",
+      "archetype": "tool_workflow",
+      "language": "sv",
+      "version": "0.2.0",
+      "contract": "0.2",
+      "interaction": "tool_episode",
+      "description": "Myndighetsmiljö för Bolagsverket: granska nyregistrering av AB mot näringsförbudsregistret, aktiekapital (25 000 kr), bankintyg, EES-krav och namnregister.",
+      "data_license": "Apache-2.0",
+      "data_source": "synthetic procedural generator grounded in naiss-se/swedish-personas-v3",
+      "qualification": {
+        "contract": "pending",
+        "L1": "pending",
+        "L2": "pending",
+        "L3": "pending"
+      },
+      "resources": {
+        "contract": "CPU, standard library",
+        "rollouts": "any OpenAI-compatible chat model (svrl.rollout)"
+      },
+      "splits": "SHA-256-derived train/dev/eval namespaces + UUID-hash persona isolation",
+      "answer_type": null
+    },
+    {
       "id": "brandingenjor_tillsyn_forelaggande",
       "title": "Brandskyddstillsyn (LSO): föreläggande, vite och nyttjandeförbud",
       "area": "public_safety",
@@ -1000,6 +1056,34 @@
       "contract": "0.2",
       "interaction": "tool_episode",
       "description": "Flerstegs verktygsmiljö för brandman: kontrollera tryck, batteri, besiktning och funktion på rökdykarutrustning, värmekameror och hydraulverktyg (5411-07).",
+      "data_license": "Apache-2.0",
+      "data_source": "synthetic procedural generator grounded in naiss-se/swedish-personas-v3",
+      "qualification": {
+        "contract": "pending",
+        "L1": "pending",
+        "L2": "pending",
+        "L3": "pending"
+      },
+      "resources": {
+        "contract": "CPU, standard library",
+        "rollouts": "any OpenAI-compatible chat model (svrl.rollout)"
+      },
+      "splits": "SHA-256-derived train/dev/eval namespaces + UUID-hash persona isolation",
+      "answer_type": null
+    },
+    {
+      "id": "brf_styrelse_andrahandsuthyrning",
+      "title": "BRF-förvaltning: andrahandsuthyrning och ombyggnad (BRL)",
+      "area": "facilities",
+      "capability": "execute",
+      "ssyk_code": "3334",
+      "isced_f": "0416",
+      "archetype": "tool_workflow",
+      "language": "sv",
+      "version": "0.2.0",
+      "contract": "0.2",
+      "interaction": "tool_episode",
+      "description": "Flerstegs kontorsmiljö för fastighetsförvaltare/BRF: pröva andrahandsuthyrning (beaktansvärda skäl, maxtid, avgifter) och bärande ombyggnad enligt 7 kap. bostadsrättslagen.",
       "data_license": "Apache-2.0",
       "data_source": "synthetic procedural generator grounded in naiss-se/swedish-personas-v3",
       "qualification": {
@@ -1308,6 +1392,34 @@
       "contract": "0.2",
       "interaction": "tool_episode",
       "description": "Djup 8-verktygsmiljö för försäljningsassistent: korsgranska CRM-affärer mot kreditpoäng, prislista och säljchefens rabattundantag i inkorgen (4114-01).",
+      "data_license": "Apache-2.0",
+      "data_source": "synthetic procedural generator grounded in naiss-se/swedish-personas-v3",
+      "qualification": {
+        "contract": "pending",
+        "L1": "pending",
+        "L2": "pending",
+        "L3": "pending"
+      },
+      "resources": {
+        "contract": "CPU, standard library",
+        "rollouts": "any OpenAI-compatible chat model (svrl.rollout)"
+      },
+      "splits": "SHA-256-derived train/dev/eval namespaces + UUID-hash persona isolation",
+      "answer_type": null
+    },
+    {
+      "id": "csn_studiemedel_studieresultat",
+      "title": "CSN: studiemedel, Ladok-poäng och fribeloppsreduktion",
+      "area": "public_sector",
+      "capability": "execute",
+      "ssyk_code": "3359",
+      "isced_f": "0421",
+      "archetype": "tool_workflow",
+      "language": "sv",
+      "version": "0.2.0",
+      "contract": "0.2",
+      "interaction": "tool_episode",
+      "description": "Myndighetsmiljö för CSN: pröva studiemedel mot Ladok (62,5 % / 75 %-regeln), särskilda skäl och fribeloppsreduktion (61 % av överskjutande inkomst).",
       "data_license": "Apache-2.0",
       "data_source": "synthetic procedural generator grounded in naiss-se/swedish-personas-v3",
       "qualification": {
@@ -1937,6 +2049,34 @@
       "answer_type": null
     },
     {
+      "id": "forsakringskassan_bostadsbidrag_handlaggning",
+      "title": "Försäkringskassan: bostadsbidrag, AGI och 25 § FL",
+      "area": "public_sector",
+      "capability": "execute",
+      "ssyk_code": "3353",
+      "isced_f": "0421",
+      "archetype": "tool_workflow",
+      "language": "sv",
+      "version": "0.2.0",
+      "contract": "0.2",
+      "interaction": "tool_episode",
+      "description": "Myndighetsmiljö för Försäkringskassan: korsgranska ansökningar om bostadsbidrag mot AGI-inkomst, folkbokföring (sambo/barn) och hyreskontrakt samt hantera 25 § FL-kommunicering.",
+      "data_license": "Apache-2.0",
+      "data_source": "synthetic procedural generator grounded in naiss-se/swedish-personas-v3",
+      "qualification": {
+        "contract": "pending",
+        "L1": "pending",
+        "L2": "pending",
+        "L3": "pending"
+      },
+      "resources": {
+        "contract": "CPU, standard library",
+        "rollouts": "any OpenAI-compatible chat model (svrl.rollout)"
+      },
+      "splits": "SHA-256-derived train/dev/eval namespaces + UUID-hash persona isolation",
+      "answer_type": null
+    },
+    {
       "id": "forskola_narvaro_allergi_tavla",
       "title": "Morgoninskrivning och specialkost på förskola",
       "area": "education",
@@ -2257,6 +2397,34 @@
       "contract": "0.2",
       "interaction": "tool_episode",
       "description": "Djup 7-verktygsmiljö för hotellreceptionist: matcha ankomster, rumsstatus och gästmejl (allergi, husdjur, sen ankomst) samt hantera VIP-uppgradering och ombokning (4224-02).",
+      "data_license": "Apache-2.0",
+      "data_source": "synthetic procedural generator grounded in naiss-se/swedish-personas-v3",
+      "qualification": {
+        "contract": "pending",
+        "L1": "pending",
+        "L2": "pending",
+        "L3": "pending"
+      },
+      "resources": {
+        "contract": "CPU, standard library",
+        "rollouts": "any OpenAI-compatible chat model (svrl.rollout)"
+      },
+      "splits": "SHA-256-derived train/dev/eval namespaces + UUID-hash persona isolation",
+      "answer_type": null
+    },
+    {
+      "id": "hr_lonekartlaggning_diskriminering",
+      "title": "HR: årlig lönekartläggning enligt diskrimineringslagen",
+      "area": "hr",
+      "capability": "execute",
+      "ssyk_code": "2423",
+      "isced_f": "0413",
+      "archetype": "tool_workflow",
+      "language": "sv",
+      "version": "0.2.0",
+      "contract": "0.2",
+      "interaction": "tool_episode",
+      "description": "Flerstegs kontorsmiljö för HR-specialist: identifiera lönegap >= 5 %, pröva sakliga faktorer (erfarenhet/ansvar) och flagga osakliga skillnader för lönejustering enligt 3 kap. diskrimineringslagen.",
       "data_license": "Apache-2.0",
       "data_source": "synthetic procedural generator grounded in naiss-se/swedish-personas-v3",
       "qualification": {
@@ -2743,6 +2911,34 @@
       "answer_type": "mapping"
     },
     {
+      "id": "kronofogden_loneutmatning_forbehall",
+      "title": "Kronofogden: löneutmätning och förbehållsbelopp (7 kap. UB)",
+      "area": "finance",
+      "capability": "execute",
+      "ssyk_code": "3359",
+      "isced_f": "0421",
+      "archetype": "tool_workflow",
+      "language": "sv",
+      "version": "0.2.0",
+      "contract": "0.2",
+      "interaction": "tool_episode",
+      "description": "Myndighetsmiljö för Kronofogden: beräkna förbehållsbelopp (normalbelopp för vuxen/barn + boendekostnad) och besluta om löneutmätning, nollbeslut eller arbetsgivaruppgift.",
+      "data_license": "Apache-2.0",
+      "data_source": "synthetic procedural generator grounded in naiss-se/swedish-personas-v3",
+      "qualification": {
+        "contract": "pending",
+        "L1": "pending",
+        "L2": "pending",
+        "L3": "pending"
+      },
+      "resources": {
+        "contract": "CPU, standard library",
+        "rollouts": "any OpenAI-compatible chat model (svrl.rollout)"
+      },
+      "splits": "SHA-256-derived train/dev/eval namespaces + UUID-hash persona isolation",
+      "answer_type": null
+    },
+    {
       "id": "kundservice_reklamation_sla",
       "title": "Reklamation, ångerrätt och SLA-svarsfrist",
       "area": "support",
@@ -2937,6 +3133,34 @@
       },
       "splits": "SHA-256-derived train/dev/eval namespaces + UUID-hash persona isolation",
       "answer_type": "mapping"
+    },
+    {
+      "id": "lansstyrelsen_strandskydd_dispens",
+      "title": "Länsstyrelsen: överprövning av strandskyddsdispens (7 kap. MB)",
+      "area": "public_sector",
+      "capability": "execute",
+      "ssyk_code": "2133",
+      "isced_f": "0521",
+      "archetype": "tool_workflow",
+      "language": "sv",
+      "version": "0.2.0",
+      "contract": "0.2",
+      "interaction": "tool_episode",
+      "description": "Myndighetsmiljö för Länsstyrelsen: pröva kommunala strandskyddsdispenser mot 7 kap. 18 c § MB, fri passage, Natura 2000 och naturvärdesinventering.",
+      "data_license": "Apache-2.0",
+      "data_source": "synthetic procedural generator grounded in naiss-se/swedish-personas-v3",
+      "qualification": {
+        "contract": "pending",
+        "L1": "pending",
+        "L2": "pending",
+        "L3": "pending"
+      },
+      "resources": {
+        "contract": "CPU, standard library",
+        "rollouts": "any OpenAI-compatible chat model (svrl.rollout)"
+      },
+      "splits": "SHA-256-derived train/dev/eval namespaces + UUID-hash persona isolation",
+      "answer_type": null
     },
     {
       "id": "lantbruk_foder_budget",
@@ -3238,6 +3462,34 @@
       },
       "splits": "SHA-256-derived train/dev/eval namespaces + UUID-hash persona isolation",
       "answer_type": "mapping"
+    },
+    {
+      "id": "migrationsverket_arbetstillstand_provning",
+      "title": "Migrationsverket: arbetstillstånd, försörjningskrav och UtlL",
+      "area": "public_sector",
+      "capability": "execute",
+      "ssyk_code": "3359",
+      "isced_f": "0421",
+      "archetype": "tool_workflow",
+      "language": "sv",
+      "version": "0.2.0",
+      "contract": "0.2",
+      "interaction": "tool_episode",
+      "description": "Myndighetsmiljö för Migrationsverket: pröva arbetstillstånd mot försörjningskrav (28 480 kr), 10-dagars utannonsering, skatteskuld, fackligt yttrande, försäkringar och passets giltighetstid.",
+      "data_license": "Apache-2.0",
+      "data_source": "synthetic procedural generator grounded in naiss-se/swedish-personas-v3",
+      "qualification": {
+        "contract": "pending",
+        "L1": "pending",
+        "L2": "pending",
+        "L3": "pending"
+      },
+      "resources": {
+        "contract": "CPU, standard library",
+        "rollouts": "any OpenAI-compatible chat model (svrl.rollout)"
+      },
+      "splits": "SHA-256-derived train/dev/eval namespaces + UUID-hash persona isolation",
+      "answer_type": null
     },
     {
       "id": "mjukvara_semver_beroenden",
@@ -4600,6 +4852,34 @@
       },
       "splits": "SHA-256-derived train/dev/eval namespaces + UUID-hash persona isolation",
       "answer_type": "mapping"
+    },
+    {
+      "id": "trafikverket_banarbete_spartilldelning",
+      "title": "Trafikverket: tågplan, spårtilldelning och banarbete",
+      "area": "logistics",
+      "capability": "execute",
+      "ssyk_code": "2142",
+      "isced_f": "0714",
+      "archetype": "tool_workflow",
+      "language": "sv",
+      "version": "0.2.0",
+      "contract": "0.2",
+      "interaction": "tool_episode",
+      "description": "Myndighetsmiljö för Trafikverket: samordna tåglägen och banarbeten mot sträckkapacitet, omledningssträckor och akuta trafikledningsstopp.",
+      "data_license": "Apache-2.0",
+      "data_source": "synthetic procedural generator grounded in naiss-se/swedish-personas-v3",
+      "qualification": {
+        "contract": "pending",
+        "L1": "pending",
+        "L2": "pending",
+        "L3": "pending"
+      },
+      "resources": {
+        "contract": "CPU, standard library",
+        "rollouts": "any OpenAI-compatible chat model (svrl.rollout)"
+      },
+      "splits": "SHA-256-derived train/dev/eval namespaces + UUID-hash persona isolation",
+      "answer_type": null
     },
     {
       "id": "transportledare_co2_utslapp",
@@ -8875,5 +9155,5 @@
       "issue_url": "https://github.com/BirgerMoell/svenska-rl/issues/102"
     }
   ],
-  "source_sha256": "9dea7984c06b51f9e8975b580309014e2345fe316af3cedd07c423968d0fb23a"
+  "source_sha256": "0bc3bef6d1fdc319cf7720eb54adf4d012ed5d9cee836fa81d6a6e75ba49bc9d"
 }
