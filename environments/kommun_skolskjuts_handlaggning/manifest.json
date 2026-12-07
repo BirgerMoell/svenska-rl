@@ -1,0 +1,20 @@
+{
+  "id": "kommun_skolskjuts_handlaggning",
+  "title": "Kommun: skolskjutsprövning (10 kap. 32 § Skollagen)",
+  "area": "public_sector",
+  "capability": "execute",
+  "ssyk_code": "3359",
+  "isced_f": "0111",
+  "archetype": "tool_workflow",
+  "language": "sv",
+  "version": "0.2.0",
+  "contract": "0.2",
+  "interaction": "tool_episode",
+  "description": "Kommunal kontorsmiljö: pröva skolskjutsansökningar mot avståndsgränser (F–3/4–6/7–9), trafikfarlig skolväg, funktionsnedsättning och merkostnad vid val av annan skola.",
+  "data_license": "Apache-2.0",
+  "data_source": "synthetic procedural generator grounded in naiss-se/swedish-personas-v3",
+  "qualification": {"contract": "pending", "L1": "pending", "L2": "pending", "L3": "pending"},
+  "resources": {"contract": "CPU, standard library", "rollouts": "any OpenAI-compatible chat model (svrl.rollout)"},
+  "splits": "SHA-256-derived train/dev/eval namespaces + UUID-hash persona isolation",
+  "answer_type": null
+}

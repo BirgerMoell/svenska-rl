@@ -596,6 +596,34 @@
       "answer_type": "mapping"
     },
     {
+      "id": "arbetsmiljoverket_inspektion_skyddsstopp_vite",
+      "title": "Arbetsmiljöverket: inspektion, skyddsstopp och sanktionsavgift",
+      "area": "public_sector",
+      "capability": "execute",
+      "ssyk_code": "3257",
+      "isced_f": "1022",
+      "archetype": "tool_workflow",
+      "language": "sv",
+      "version": "0.2.0",
+      "contract": "0.2",
+      "interaction": "tool_episode",
+      "description": "Myndighetsmiljö för Arbetsmiljöverket: handlägg arbetsplatsinspektioner med omedelbart förbud (7 kap. 7 § AML), sanktionsavgifter efter företagsstorlek och inspektionsmeddelanden.",
+      "data_license": "Apache-2.0",
+      "data_source": "synthetic procedural generator grounded in naiss-se/swedish-personas-v3",
+      "qualification": {
+        "contract": "pending",
+        "L1": "pending",
+        "L2": "pending",
+        "L3": "pending"
+      },
+      "resources": {
+        "contract": "CPU, standard library",
+        "rollouts": "any OpenAI-compatible chat model (svrl.rollout)"
+      },
+      "splits": "SHA-256-derived train/dev/eval namespaces + UUID-hash persona isolation",
+      "answer_type": null
+    },
+    {
       "id": "arbetsterapeut_barthel_adl",
       "title": "Barthel ADL-index och beroendegrad (arbetsterapi)",
       "area": "administration",
@@ -1937,6 +1965,34 @@
       "answer_type": "mapping"
     },
     {
+      "id": "elsakerhetsverket_elinstallationsforetag_tillsyn",
+      "title": "Elsäkerhetsverket: elinstallationsföretag och akut elfara",
+      "area": "public_sector",
+      "capability": "execute",
+      "ssyk_code": "2151",
+      "isced_f": "0713",
+      "archetype": "tool_workflow",
+      "language": "sv",
+      "version": "0.2.0",
+      "contract": "0.2",
+      "interaction": "tool_episode",
+      "description": "Myndighetsmiljö för Elsäkerhetsverket: granska elinstallationsföretags registrering, auktoriserad elinstallatör och akut elfara enligt elsäkerhetslagen.",
+      "data_license": "Apache-2.0",
+      "data_source": "synthetic procedural generator grounded in naiss-se/swedish-personas-v3",
+      "qualification": {
+        "contract": "pending",
+        "L1": "pending",
+        "L2": "pending",
+        "L3": "pending"
+      },
+      "resources": {
+        "contract": "CPU, standard library",
+        "rollouts": "any OpenAI-compatible chat model (svrl.rollout)"
+      },
+      "splits": "SHA-256-derived train/dev/eval namespaces + UUID-hash persona isolation",
+      "answer_type": null
+    },
+    {
       "id": "energimyndigheten_elcertifikat_ursprungsgaranti",
       "title": "Energimyndigheten: ursprungsgarantier (Cesar) och hållbarhetsbesked",
       "area": "public_sector",
@@ -3219,6 +3275,34 @@
       "answer_type": "mapping"
     },
     {
+      "id": "kommun_skolskjuts_handlaggning",
+      "title": "Kommun: skolskjutsprövning (10 kap. 32 § Skollagen)",
+      "area": "public_sector",
+      "capability": "execute",
+      "ssyk_code": "3359",
+      "isced_f": "0111",
+      "archetype": "tool_workflow",
+      "language": "sv",
+      "version": "0.2.0",
+      "contract": "0.2",
+      "interaction": "tool_episode",
+      "description": "Kommunal kontorsmiljö: pröva skolskjutsansökningar mot avståndsgränser (F–3/4–6/7–9), trafikfarlig skolväg, funktionsnedsättning och merkostnad vid val av annan skola.",
+      "data_license": "Apache-2.0",
+      "data_source": "synthetic procedural generator grounded in naiss-se/swedish-personas-v3",
+      "qualification": {
+        "contract": "pending",
+        "L1": "pending",
+        "L2": "pending",
+        "L3": "pending"
+      },
+      "resources": {
+        "contract": "CPU, standard library",
+        "rollouts": "any OpenAI-compatible chat model (svrl.rollout)"
+      },
+      "splits": "SHA-256-derived train/dev/eval namespaces + UUID-hash persona isolation",
+      "answer_type": null
+    },
+    {
       "id": "kommunekonom_kolada_nyckeltal_verktyg",
       "title": "Kommunekonom: styrkortsuppföljning med officiell Kolada-data",
       "area": "finance",
@@ -3399,6 +3483,34 @@
       "contract": "0.2",
       "interaction": "tool_episode",
       "description": "Myndighetsmiljö för Kronofogden: beräkna förbehållsbelopp (normalbelopp för vuxen/barn + boendekostnad) och besluta om löneutmätning, nollbeslut eller arbetsgivaruppgift.",
+      "data_license": "Apache-2.0",
+      "data_source": "synthetic procedural generator grounded in naiss-se/swedish-personas-v3",
+      "qualification": {
+        "contract": "pending",
+        "L1": "pending",
+        "L2": "pending",
+        "L3": "pending"
+      },
+      "resources": {
+        "contract": "CPU, standard library",
+        "rollouts": "any OpenAI-compatible chat model (svrl.rollout)"
+      },
+      "splits": "SHA-256-derived train/dev/eval namespaces + UUID-hash persona isolation",
+      "answer_type": null
+    },
+    {
+      "id": "kundservice_reklamation_konsumentkoplagen",
+      "title": "Kundservice: reklamation och hävning (Konsumentköplagen)",
+      "area": "office_admin",
+      "capability": "execute",
+      "ssyk_code": "4225",
+      "isced_f": "0414",
+      "archetype": "tool_workflow",
+      "language": "sv",
+      "version": "0.2.0",
+      "contract": "0.2",
+      "interaction": "tool_episode",
+      "description": "Kontorsmiljö för reklamationshandläggare: pröva konsumentreklamationer enligt KKL (2022:260) med 36 mån frist, 24 mån omvänd bevisbörda och hävning efter 2 reparationer.",
       "data_license": "Apache-2.0",
       "data_source": "synthetic procedural generator grounded in naiss-se/swedish-personas-v3",
       "qualification": {
@@ -3763,6 +3875,34 @@
       "contract": "0.2",
       "interaction": "tool_episode",
       "description": "Myndighetsmiljö för Livsmedelsverket: bedöm labbfynd (Listeria, Salmonella, allergener) och distribution för beslut om intern spärr, offentlig återkallelse eller RASFF EU-larm.",
+      "data_license": "Apache-2.0",
+      "data_source": "synthetic procedural generator grounded in naiss-se/swedish-personas-v3",
+      "qualification": {
+        "contract": "pending",
+        "L1": "pending",
+        "L2": "pending",
+        "L3": "pending"
+      },
+      "resources": {
+        "contract": "CPU, standard library",
+        "rollouts": "any OpenAI-compatible chat model (svrl.rollout)"
+      },
+      "splits": "SHA-256-derived train/dev/eval namespaces + UUID-hash persona isolation",
+      "answer_type": null
+    },
+    {
+      "id": "lon_och_hr_semesterarsavslut_utbetalning",
+      "title": "Löneavdelning: semesterårsavslut och semesterersättning (SemL)",
+      "area": "office_admin",
+      "capability": "execute",
+      "ssyk_code": "4313",
+      "isced_f": "0411",
+      "archetype": "tool_workflow",
+      "language": "sv",
+      "version": "0.2.0",
+      "contract": "0.2",
+      "interaction": "tool_episode",
+      "description": "Kontorsmiljö för lönespecialist: handlägg semesterårsavslut enligt Semesterlagen med 20-dagars uttagskrav, sparade dagar och semesterersättning (5,4 %/dag) i slutlön.",
       "data_license": "Apache-2.0",
       "data_source": "synthetic procedural generator grounded in naiss-se/swedish-personas-v3",
       "qualification": {
@@ -4997,6 +5137,34 @@
       "answer_type": "mapping"
     },
     {
+      "id": "sjofartsverket_lotsplikt_farled_tillsyn",
+      "title": "Sjöfartsverket: lotsplikt, PEC-dispens och farledssäkerhet",
+      "area": "public_sector",
+      "capability": "execute",
+      "ssyk_code": "3152",
+      "isced_f": "1041",
+      "archetype": "tool_workflow",
+      "language": "sv",
+      "version": "0.2.0",
+      "contract": "0.2",
+      "interaction": "tool_episode",
+      "description": "Myndighetsmiljö för Sjöfartsverket (VTS): pröva fartygsanlöp mot lotsplikt (>= 70 m eller farligt gods), giltig PEC-dispens och säkerhets-/isklassbrister.",
+      "data_license": "Apache-2.0",
+      "data_source": "synthetic procedural generator grounded in naiss-se/swedish-personas-v3",
+      "qualification": {
+        "contract": "pending",
+        "L1": "pending",
+        "L2": "pending",
+        "L3": "pending"
+      },
+      "resources": {
+        "contract": "CPU, standard library",
+        "rollouts": "any OpenAI-compatible chat model (svrl.rollout)"
+      },
+      "splits": "SHA-256-derived train/dev/eval namespaces + UUID-hash persona isolation",
+      "answer_type": null
+    },
+    {
       "id": "skatt_momsdeklaration",
       "title": "Momsdeklaration (utgående, ingående och netto)",
       "area": "accounting",
@@ -5107,6 +5275,34 @@
       },
       "splits": "SHA-256-derived train/dev/eval namespaces + UUID-hash persona isolation",
       "answer_type": "mapping"
+    },
+    {
+      "id": "skogsstyrelsen_avverkningsanmalan_nyckelbiotop",
+      "title": "Skogsstyrelsen: avverkningsanmälan, artskydd och fjällnära skog",
+      "area": "public_sector",
+      "capability": "execute",
+      "ssyk_code": "2132",
+      "isced_f": "0821",
+      "archetype": "tool_workflow",
+      "language": "sv",
+      "version": "0.2.0",
+      "contract": "0.2",
+      "interaction": "tool_episode",
+      "description": "Myndighetsmiljö för Skogsstyrelsen: granska avverkningsanmälningar mot nyckelbiotop/artskydd, fjällnära gräns, vattendrag och fornlämningar.",
+      "data_license": "Apache-2.0",
+      "data_source": "synthetic procedural generator grounded in naiss-se/swedish-personas-v3",
+      "qualification": {
+        "contract": "pending",
+        "L1": "pending",
+        "L2": "pending",
+        "L3": "pending"
+      },
+      "resources": {
+        "contract": "CPU, standard library",
+        "rollouts": "any OpenAI-compatible chat model (svrl.rollout)"
+      },
+      "splits": "SHA-256-derived train/dev/eval namespaces + UUID-hash persona isolation",
+      "answer_type": null
     },
     {
       "id": "skola_betygsbedomning",
@@ -5333,6 +5529,34 @@
       "answer_type": "mapping"
     },
     {
+      "id": "socialstyrelsen_legitimation_vardyrke_provning",
+      "title": "Socialstyrelsen: yrkeslegitimation (PSL) och språkkrav C1",
+      "area": "public_sector",
+      "capability": "execute",
+      "ssyk_code": "3359",
+      "isced_f": "0910",
+      "archetype": "tool_workflow",
+      "language": "sv",
+      "version": "0.2.0",
+      "contract": "0.2",
+      "interaction": "tool_episode",
+      "description": "Myndighetsmiljö för Socialstyrelsen: pröva legitimationsansökningar för vårdyrken mot examen, svenska C1, tredjelands kunskapsprov och 4 kap. 1 § PSL.",
+      "data_license": "Apache-2.0",
+      "data_source": "synthetic procedural generator grounded in naiss-se/swedish-personas-v3",
+      "qualification": {
+        "contract": "pending",
+        "L1": "pending",
+        "L2": "pending",
+        "L3": "pending"
+      },
+      "resources": {
+        "contract": "CPU, standard library",
+        "rollouts": "any OpenAI-compatible chat model (svrl.rollout)"
+      },
+      "splits": "SHA-256-derived train/dev/eval namespaces + UUID-hash persona isolation",
+      "answer_type": null
+    },
+    {
       "id": "specialpedagog_skolplikt_franvaro",
       "title": "Frånvaroutredning enligt Skollagen 7 kap. 19 a §",
       "area": "education",
@@ -5359,6 +5583,34 @@
       },
       "splits": "SHA-256-derived train/dev/eval namespaces + UUID-hash persona isolation",
       "answer_type": "mapping"
+    },
+    {
+      "id": "spelinspektionen_spellicens_spelpaus_tillsyn",
+      "title": "Spelinspektionen: Spelpaus.se, bonusförbud och licensåterkallelse",
+      "area": "public_sector",
+      "capability": "execute",
+      "ssyk_code": "2615",
+      "isced_f": "0421",
+      "archetype": "tool_workflow",
+      "language": "sv",
+      "version": "0.2.0",
+      "contract": "0.2",
+      "interaction": "tool_episode",
+      "description": "Myndighetsmiljö för Spelinspektionen: pröva spellicenshavare mot Spelpaus.se-krav, bonusförbud (14 kap. 9 § spellagen), GGR-sanktionsavgift och återkallelse.",
+      "data_license": "Apache-2.0",
+      "data_source": "synthetic procedural generator grounded in naiss-se/swedish-personas-v3",
+      "qualification": {
+        "contract": "pending",
+        "L1": "pending",
+        "L2": "pending",
+        "L3": "pending"
+      },
+      "resources": {
+        "contract": "CPU, standard library",
+        "rollouts": "any OpenAI-compatible chat model (svrl.rollout)"
+      },
+      "splits": "SHA-256-derived train/dev/eval namespaces + UUID-hash persona isolation",
+      "answer_type": null
     },
     {
       "id": "st_lakare_cha2ds2_vasc",
@@ -5415,6 +5667,34 @@
       },
       "splits": "SHA-256-derived train/dev/eval namespaces + UUID-hash persona isolation",
       "answer_type": "mapping"
+    },
+    {
+      "id": "stralsakerhetsmyndigheten_stralskydd_tillstand",
+      "title": "Strålsäkerhetsmyndigheten: strålskyddstillstånd och 20 mSv-gräns",
+      "area": "public_sector",
+      "capability": "execute",
+      "ssyk_code": "2111",
+      "isced_f": "0533",
+      "archetype": "tool_workflow",
+      "language": "sv",
+      "version": "0.2.0",
+      "contract": "0.2",
+      "interaction": "tool_episode",
+      "description": "Myndighetsmiljö för Strålsäkerhetsmyndigheten (SSM): kontrollera årsdos (> 20 mSv), strålkälleläckage, strålskyddsexpert och kalibrering enligt strålskyddslagen.",
+      "data_license": "Apache-2.0",
+      "data_source": "synthetic procedural generator grounded in naiss-se/swedish-personas-v3",
+      "qualification": {
+        "contract": "pending",
+        "L1": "pending",
+        "L2": "pending",
+        "L3": "pending"
+      },
+      "resources": {
+        "contract": "CPU, standard library",
+        "rollouts": "any OpenAI-compatible chat model (svrl.rollout)"
+      },
+      "splits": "SHA-256-derived train/dev/eval namespaces + UUID-hash persona isolation",
+      "answer_type": null
     },
     {
       "id": "supplier_quotes",
@@ -5678,6 +5958,34 @@
       "contract": "0.2",
       "interaction": "tool_episode",
       "description": "Myndighetsmiljö för Tillväxtverket: granska stödberättigande kostnader, betalningsbevis och 3-års de minimis-tak (3 300 000 kr) för företagsstöd.",
+      "data_license": "Apache-2.0",
+      "data_source": "synthetic procedural generator grounded in naiss-se/swedish-personas-v3",
+      "qualification": {
+        "contract": "pending",
+        "L1": "pending",
+        "L2": "pending",
+        "L3": "pending"
+      },
+      "resources": {
+        "contract": "CPU, standard library",
+        "rollouts": "any OpenAI-compatible chat model (svrl.rollout)"
+      },
+      "splits": "SHA-256-derived train/dev/eval namespaces + UUID-hash persona isolation",
+      "answer_type": null
+    },
+    {
+      "id": "tlv_lakemedelsforman_subvention_provning",
+      "title": "TLV: läkemedelsförmån, QALY-tröskel och subvention",
+      "area": "public_sector",
+      "capability": "execute",
+      "ssyk_code": "2413",
+      "isced_f": "0916",
+      "archetype": "tool_workflow",
+      "language": "sv",
+      "version": "0.2.0",
+      "contract": "0.2",
+      "interaction": "tool_episode",
+      "description": "Myndighetsmiljö för TLV: pröva läkemedelssubvention mot svårighetsgrad, QALY-kostnad (500k–1M kr), kostnadseffektiv subgrupp och billigare likvärdiga alternativ.",
       "data_license": "Apache-2.0",
       "data_source": "synthetic procedural generator grounded in naiss-se/swedish-personas-v3",
       "qualification": {
@@ -6014,6 +6322,34 @@
       "contract": "0.2",
       "interaction": "tool_episode",
       "description": "Flerstegs verktygsmiljö för väktare: logga rondpunkter och eskalera avvikelser till polisen, räddningstjänst eller fastighetsjour (5413-09).",
+      "data_license": "Apache-2.0",
+      "data_source": "synthetic procedural generator grounded in naiss-se/swedish-personas-v3",
+      "qualification": {
+        "contract": "pending",
+        "L1": "pending",
+        "L2": "pending",
+        "L3": "pending"
+      },
+      "resources": {
+        "contract": "CPU, standard library",
+        "rollouts": "any OpenAI-compatible chat model (svrl.rollout)"
+      },
+      "splits": "SHA-256-derived train/dev/eval namespaces + UUID-hash persona isolation",
+      "answer_type": null
+    },
+    {
+      "id": "valmyndigheten_partiregistrering_valsedel",
+      "title": "Valmyndigheten: registrering av partibeteckning (Vallagen)",
+      "area": "public_sector",
+      "capability": "execute",
+      "ssyk_code": "3359",
+      "isced_f": "0421",
+      "archetype": "tool_workflow",
+      "language": "sv",
+      "version": "0.2.0",
+      "contract": "0.2",
+      "interaction": "tool_episode",
+      "description": "Myndighetsmiljö för Valmyndigheten: pröva ansökningar om partibeteckning mot 2 kap. vallagen (1 500/100/50 underskrifter och förväxlingsbarhet).",
       "data_license": "Apache-2.0",
       "data_source": "synthetic procedural generator grounded in naiss-se/swedish-personas-v3",
       "qualification": {
@@ -10079,5 +10415,5 @@
       "issue_url": "https://github.com/BirgerMoell/svenska-rl/issues/102"
     }
   ],
-  "source_sha256": "c61b6c67b4d0590dadc4e261c76500038c6049e7d5290ac2aa4ec37447812d79"
+  "source_sha256": "02ade25f2880e2689c0be19a7055017f48826a0de0269143bdbde02ffdd6aae5"
 }
