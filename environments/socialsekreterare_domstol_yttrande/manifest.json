@@ -1,0 +1,20 @@
+{
+  "id": "socialsekreterare_domstol_yttrande",
+  "title": "Yttrande till förvaltningsrätt (SoL / LVU)",
+  "area": "public_sector",
+  "capability": "verify",
+  "ssyk_code": "2669",
+  "isced_f": "0923",
+  "archetype": "editorial_contract",
+  "language": "sv",
+  "version": "0.2.0",
+  "contract": "0.2",
+  "interaction": "typed_answer",
+  "description": "Bedöm rättslig grund (SoL/LVU), rekommendation och 6 § LVU för domstolsyttrande med rubriker för CascadeRLJudge-bedömning av saklighet och klarspråk (2669-05).",
+  "data_license": "Apache-2.0",
+  "data_source": "synthetic procedural generator grounded in naiss-se/swedish-personas-v3",
+  "qualification": {"contract": "pending", "L1": "pending", "L2": "pending", "L3": "pending"},
+  "resources": {"contract": "CPU, standard library", "rollouts": "any OpenAI-compatible chat model (svrl.rollout)"},
+  "splits": "SHA-256-derived train/dev/eval namespaces + UUID-hash persona isolation",
+  "answer_type": "mapping"
+}
